@@ -7,7 +7,7 @@ lang: ja
 alternate_url: /research/
 description: "李 嘉譽（Alvin Ka Yue Li）の主な論文。KAGRA による重力波源の位置推定、重力レンズ効果の探索、TESLA・TESLA-X の研究成果を日本語で紹介します。"
 summary:
-  - ["専門分野", "重力波の速報配信、重力レンズ効果、重力波源の位置推定"]
+  - ["専門分野", "低遅延重力波探索、重力波源の位置推定、重力波の重力レンズ効果"]
   - { label: "国際共同研究での役割", roles: [alerts, lensing] }
   - ["解析手法", "TESLA・TESLA-X による探索、GstLAL を使ったリアルタイム解析、複数の信号を組み合わせた解析"]
 ---

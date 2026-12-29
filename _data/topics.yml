@@ -21,11 +21,11 @@
     question: How can we alert astronomers in time to catch the fading light from a merger?
     detail: I help coordinate the development and operation of the LVK alert system. We add simulated signals to recorded detector data to measure how quickly and accurately we can alert observers.
   ja:
-    work: LVK の重力波リアルタイム検出・速報配信システム
+    work: 重力波のリアルタイム検出とアラート発信（LVK）
     caption: 重力波が届く方向と各検出器の感度
-    title: 重力波の速報配信
-    question: 合体に伴う光が弱まる前に、世界の観測者に知らせるには？
-    detail: LVK の速報システムの開発と運用を取りまとめています。過去の観測データに模擬信号を加え、どれだけ早く正確に観測者に知らせることができるかを検証します。
+    title: 重力波のリアルタイム検出とアラート発信
+    question: 合体に伴う光が弱まる前に、望遠鏡で追観測を始めるには？
+    detail: LVK の重力波検出・アラート発信システムの開発と運用を取りまとめています。過去の観測データに模擬信号を加え、アラートの発信までにかかる時間と重力波源の位置推定の精度を検証します。
 - slug: sky-localization
   figure: kagra_skymap_example_2604_13580.png
   en:

@@ -7,7 +7,7 @@ lang: ja
 alternate_url: /
 seo_title: "李 嘉譽（Alvin Ka Yue Li）｜東京大学 RESCEU 特任助教"
 person_schema: true
-description: "東京大学ビッグバン宇宙国際研究センター（RESCEU）特任助教、李 嘉譽（Alvin Ka Yue Li）の研究・教育活動。重力波の重力レンズ効果、速報配信、重力波源の位置推定を研究しています。"
+description: "東京大学ビッグバン宇宙国際研究センター（RESCEU）特任助教、李 嘉譽（Alvin Ka Yue Li）の研究・教育活動。専門は低遅延重力波探索、重力波源の位置推定、重力波の重力レンズ効果です。"
 ---
 
 <section class="hero">
@@ -38,7 +38,7 @@ description: "東京大学ビッグバン宇宙国際研究センター（RESCEU
   </article>
   <article class="card">
     <h3>研究</h3>
-    <p>重力波の速報配信、位置推定、重力レンズ効果に関する主な論文を紹介します。</p>
+    <p>低遅延重力波探索、重力波源の位置推定、重力レンズ効果に関する主な論文を紹介します。</p>
     <a aria-label="研究について詳しく見る" href="{{ '/ja/research/' | relative_url }}">詳しく見る</a>
   </article>
   <article class="card">
@@ -60,7 +60,7 @@ description: "東京大学ビッグバン宇宙国際研究センター（RESCEU
 
 ## 国際共同研究での役割
 
-<p>重力波観測の国際共同研究組織 LIGO–Virgo–KAGRA（LVK）で、二つのグループの共同代表を務めています。一つは重力波をリアルタイムで検出し、世界の観測者に速報を届けるシステムを開発・運用しています。もう一つは、同じ合体から複数の信号が届く現象など、重力レンズ効果の痕跡を探しています。</p>
+<p>重力波観測の国際共同研究組織 LIGO–Virgo–KAGRA（LVK）で、二つのグループの共同代表を務めています。一つは、重力波の候補をリアルタイムで検出し、世界各地の観測チームにアラートを送るシステムを開発・運用しています。もう一つは、同じ合体から複数の信号が届く現象など、重力レンズ効果の痕跡を探しています。</p>
 
 {% include leadership.html %}
 

@@ -58,13 +58,13 @@ summary:
 <ul class="list-clean">
   <li><strong><a href="https://doi.org/10.1103/h9s9-751x">KAGRA の感度と重力波源の位置推定</a></strong><br><span class="meta">中性子星連星の合体を想定し、国際観測網に KAGRA が加わる効果を調べました。</span></li>
   <li><strong><a href="https://arxiv.org/abs/2604.16561">複数の重力レンズ像を用いた位置推定</a></strong><br><span class="meta">同じ合体から複数の信号が届く場合に、重力波源の位置をどこまで絞れるかを調べました。</span></li>
-  <li><strong><a href="https://arxiv.org/abs/2308.04545">第4次観測期間の重力波速報</a></strong><br><span class="meta">天球図をはじめ、望遠鏡による追観測に必要な速報の性能を評価した論文です。</span></li>
+  <li><strong><a href="https://arxiv.org/abs/2308.04545">第4次観測期間（O4）に向けた重力波アラートの性能評価</a></strong><br><span class="meta">模擬信号を使って、アラートの発信までにかかる時間や、天球図に示された重力波源の位置推定の精度を調べた論文です。</span></li>
 </ul>
 
 ## 関連ページ
 
 <ul class="list-clean">
   <li><strong><a href="{{ '/ja/interests/targeted-lensing/#localization' | relative_url }}">複数の重力レンズ像を使った位置推定</a></strong></li>
-  <li><strong><a href="{{ '/ja/interests/low-latency/' | relative_url }}">重力波の速報配信</a></strong></li>
+  <li><strong><a href="{{ '/ja/interests/low-latency/' | relative_url }}">重力波のリアルタイム検出とアラート発信</a></strong></li>
   <li><strong><a href="{{ '/ja/research/#publications' | relative_url }}">主な論文</a></strong></li>
 </ul>
