@@ -265,6 +265,14 @@ h1 {
     margin: 0 0 16px;
 }
 
+.hero .name-en {
+    display: inline-block;
+}
+
+.hero h1 .name-en {
+    font-size: 0.7em;
+}
+
 h2 {
     font-size: 1.45rem;
     margin: 34px 0 16px;

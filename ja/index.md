@@ -13,7 +13,7 @@ description: "東京大学ビッグバン宇宙国際研究センター（RESCEU
 <section class="hero">
   <div>
     <p class="eyebrow">重力波データ解析</p>
-    <h1 lang="en">Alvin Ka Yue Li</h1>
+    <h1><span class="nowrap">{{ site.author.name_ja }}</span><span class="name-en" lang="en">（{{ site.author.name }}）</span></h1>
     <p class="lead">東京大学 RESCEU の特任助教として、重力波のデータを解析し、重力レンズ効果の探索や重力波源の位置推定、速報配信に取り組んでいます。</p>
     <div class="hero-actions">
       <a class="button" href="{{ '/ja/about/' | relative_url }}">プロフィール</a>
@@ -23,8 +23,8 @@ description: "東京大学ビッグバン宇宙国際研究センター（RESCEU
     </div>
   </div>
   <figure class="visual-panel">
-    <img fetchpriority="high" src="{{ '/assets/images/alvin_profile.jpg' | relative_url }}" alt="KAGRA のロゴを表示したノートパソコンの隣に座る Alvin Ka Yue Li">
-    <figcaption class="caption">{{ site.author.name_ja }}（Alvin Ka Yue Li）</figcaption>
+    <img fetchpriority="high" src="{{ '/assets/images/alvin_profile.jpg' | relative_url }}" alt="KAGRA のロゴを表示したノートパソコンの隣に座る {{ site.author.name_ja }}">
+    <figcaption class="caption">{{ site.author.name_ja }}<span class="name-en" lang="en">（{{ site.author.name }}）</span></figcaption>
   </figure>
 </section>
 
