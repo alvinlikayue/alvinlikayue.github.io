@@ -6,38 +6,56 @@ permalink: /interests/low-latency/
 lang: en
 alternate_url: /ja/interests/low-latency/
 description: "How a low-latency gravitational-wave alert reaches observers, and how Alvin Ka Yue Li helps integrate KAGRA into the LVK alert system."
+summary:
+  - ["Role", "KAGRA co-chair, LVK Low-Latency Alert and Electromagnetic Follow-up Group"]
+  - ["Scope", "Detection pipelines, validation, and alert workflows"]
+  - ["Use case", "Rapid electromagnetic follow-up and multi-messenger astronomy"]
 ---
 
-# Rapid gravitational-wave alerts
+<h1 id="rapid-gravitational-wave-alerts"><span id="low-latency-detection">Rapid gravitational-wave alerts</span></h1>
 
 <p class="lead">The light from a neutron star merger can fade quickly. To catch it, astronomers need to know when the merger happened, where to point their telescopes and what kinds of objects might have collided.</p>
 
 As KAGRA co-chair of the LVK Low-Latency Alert and Electromagnetic Follow-up Group, I coordinate work across the LIGO–Virgo–KAGRA Collaboration to integrate KAGRA data into the rapid-alert system and test how it performs.
 
-## From detector data to an alert
+{% include summary.html %}
 
-<ol class="steps">
-  <li><h3>Find a candidate</h3><p>We compare incoming data with the waveforms expected from merging binaries. We then estimate how often detector noise alone would produce a candidate at least this convincing.</p></li>
-  <li><h3>Estimate its direction and source</h3><p>Differences in arrival time and amplitude help us map likely positions on the sky. We also estimate whether the binary contained a neutron star.</p></li>
-  <li><h3>Notify observers</h3><p>Observing teams compare the sky map with their field of view and local observing conditions to choose which regions to cover first.</p></li>
+<h2 id="from-detector-data-to-an-alert"><span id="what-i-focus-on">From detector data to an alert</span></h2>
+
+<ol class="research-list">
+  <li class="research-item"><div><h3>Find a candidate</h3><p>We compare incoming data with the waveforms expected from merging binaries. We then estimate how often detector noise alone would produce a candidate at least this convincing.</p></div></li>
+  <li class="research-item"><div><h3>Estimate its direction and source</h3><p>Differences in arrival time and amplitude help us map likely positions on the sky. We also estimate whether the binary contained a neutron star.</p></div></li>
+  <li class="research-item"><div><h3>Notify observers</h3><p>Observing teams compare the sky map with their field of view and local observing conditions to choose which regions to cover first.</p></div></li>
 </ol>
 
 ## Testing the speed and reliability of alerts
 
-We replay past detector data at its original speed and add simulated mergers with known times and positions. This lets us see where delays arise and compare what the alert says with what we put into the data.
+<div class="split-feature">
+  <div>
+    <p>We replay past detector data at its original speed and add simulated mergers with known times and positions. This lets us see where delays arise and compare what the alert says with what we put into the data.</p>
+  </div>
+  <figure class="visual-panel">
+    <img loading="lazy" src="{{ '/assets/graphics/low-latency.svg' | relative_url }}" alt="">
+    <figcaption class="caption">A schematic gravitational-wave signal. The frequency and amplitude rise as the two objects spiral together.</figcaption>
+  </figure>
+</div>
 
 An alert includes estimates that help observers decide whether to look for light from a merger. For example, **HasNS** estimates the probability that at least one object had a mass consistent with a neutron star. **HasRemnant** concerns matter left outside the final object. **HasMassGap** indicates how likely it is that either object had a mass in the proposed gap between neutron stars and black holes.
 
 The [IGWN Public Alerts User Guide](https://rtd.igwn.org/projects/userguide/en/stable/analysis/inference.html) shows how these estimates performed on simulated signals in the O3 Mock Data Challenge.
 
-## Related papers
+<h2 id="related-papers"><span id="representative-papers">Related papers</span></h2>
 
-- [Testing alert products for the fourth observing run (O4)](https://arxiv.org/abs/2308.04545)
-- [Low-latency alerts during the second observing run (O2)](https://arxiv.org/abs/1901.03310)
-- [How KAGRA’s sensitivity affects sky localization](https://doi.org/10.1103/h9s9-751x)
+<ul class="list-clean">
+  <li><a href="https://arxiv.org/abs/2308.04545">Testing alert products for the fourth observing run (O4)</a></li>
+  <li><a href="https://arxiv.org/abs/1901.03310">Low-latency alerts during the second observing run (O2)</a></li>
+  <li><a href="https://doi.org/10.1103/h9s9-751x">How KAGRA’s sensitivity affects sky localization</a></li>
+</ul>
 
-<div class="link-row">
-  <a href="{{ '/interests/sky-localization/' | relative_url }}">Compare sky maps →</a>
-  <a href="{{ '/research/' | relative_url }}">Selected publications →</a>
-  <a href="{{ '/contact/' | relative_url }}">Contact →</a>
-</div>
+## Related Work
+
+<ul class="list-clean">
+  <li><strong><a href="{{ '/interests/sky-localization/' | relative_url }}">Compare sky maps</a></strong></li>
+  <li><strong><a href="{{ '/research/#publications' | relative_url }}">Selected publications</a></strong></li>
+  <li><strong><a href="{{ '/contact/' | relative_url }}">Contact</a></strong></li>
+</ul>

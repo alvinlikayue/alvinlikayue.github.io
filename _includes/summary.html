@@ -1,0 +1,9 @@
+<div class="research-summary">
+  {% for item in page.summary %}
+  <div>
+    <span class="summary-label">{{ item[0] }}</span>
+    <strong>{{ item[1] }}</strong>
+    {% if item[2] %}<br><strong>{{ item[2] }}</strong>{% endif %}
+  </div>
+  {% endfor %}
+</div>

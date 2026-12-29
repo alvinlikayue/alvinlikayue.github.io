@@ -9,24 +9,21 @@
   {% assign overview = prefix | append: 'interests/' | append: paper.topic | append: '/' %}
   {% if paper.section %}{% assign overview = overview | append: '#' | append: paper.section %}{% endif %}
   <article class="publication" id="{{ paper.id }}">
-    <div class="pub-year">{{ paper.year }}</div>
-    <div>
-      {% if page.lang == 'ja' and paper.ja_title %}
-      <h2><a href="{{ overview | relative_url }}">{{ paper.ja_title | escape }}</a></h2>
-      <p>{{ paper.ja | escape }}</p>
-      <p class="original-title" lang="en"><a href="{{ article_url }}">{{ paper.title | escape }}</a></p>
-      {% else %}
-      <h2 lang="en"><a href="{{ article_url }}">{{ paper.title | escape }}</a></h2>
-      {% endif %}
-      <p class="authors" lang="en">{{ paper.authors | escape }}</p>
-      <p class="venue">{% if paper.journal %}<span lang="en">{{ paper.journal }}</span>{% elsif page.lang == 'ja' %}プレプリント{% else %}Preprint{% endif %}</p>
-      {% unless page.lang == 'ja' and paper.ja_title %}<p>{{ paper[page.lang] | escape }}</p>{% endunless %}
-      <div class="pub-links">
-        {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">DOI</a>{% endif %}
-        <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv:{{ paper.arxiv }}</a>
-        {% if paper.record %}<a href="{{ paper.record }}">researchmap</a>{% endif %}
-        <a href="{{ overview | relative_url }}">{% if page.lang == 'ja' %}研究解説{% else %}Research overview{% endif %} <span aria-hidden="true">→</span></a>
-      </div>
+    {% if page.lang == 'ja' and paper.ja_title %}
+    <h3><a href="{{ overview | relative_url }}">{{ paper.ja_title | escape }}</a></h3>
+    <p>{{ paper.ja | escape }}</p>
+    <p class="original-title" lang="en"><a href="{{ article_url }}">{{ paper.title | escape }}</a></p>
+    {% else %}
+    <h3 lang="en"><a href="{{ article_url }}">{{ paper.title | escape }}</a></h3>
+    {% endif %}
+    <p class="authors" lang="en">{{ paper.authors | escape }}</p>
+    <p class="venue">{{ paper.year }} · {% if paper.journal %}<span lang="en">{{ paper.journal }}</span>{% elsif page.lang == 'ja' %}プレプリント{% else %}Preprint{% endif %}</p>
+    {% unless page.lang == 'ja' and paper.ja_title %}<p>{{ paper[page.lang] | escape }}</p>{% endunless %}
+    <div class="pub-links">
+      {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">DOI</a>{% endif %}
+      <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv:{{ paper.arxiv }}</a>
+      {% if paper.record %}<a href="{{ paper.record }}">researchmap</a>{% endif %}
+      <a href="{{ overview | relative_url }}">{% if page.lang == 'ja' %}研究解説{% else %}Research overview{% endif %} <span aria-hidden="true">→</span></a>
     </div>
   </article>
   {% endfor %}

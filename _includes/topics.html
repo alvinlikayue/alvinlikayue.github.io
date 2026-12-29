@@ -1,16 +1,74 @@
-{% assign prefix = '/' %}{% if page.lang == 'ja' %}{% assign prefix = '/ja/' %}{% endif %}
-<div class="topics{% unless page.nav_key == 'home' %} topics-expanded{% endunless %}">
+{% assign interests = '/interests/' %}{% if page.lang == 'ja' %}{% assign interests = '/ja/interests/' %}{% endif %}
+{% if page.nav_key == 'home' or page.nav_key == 'about' %}
+<ul class="list-clean">
   {% for topic in site.data.topics %}
   {% assign copy = topic[page.lang] %}
-  <article class="topic">
-    <img src="{{ '/assets/graphics/' | append: topic.slug | append: '.svg' | relative_url }}" alt="" width="360" height="146">
+  <li>
+    <strong><a href="{{ interests | append: topic.slug | append: '/' | relative_url }}">{% if page.nav_key == 'home' %}{{ copy.work }}{% else %}{{ copy.title }}{% endif %}</a></strong>
+    <br><span class="meta">{{ copy.question }}</span>
+  </li>
+  {% endfor %}
+</ul>
+{% elsif page.nav_key == 'research' %}
+<div class="research-list">
+  {% for topic in site.data.topics %}
+  {% assign copy = topic[page.lang] %}
+  <section class="research-item">
+    <span class="research-number" aria-hidden="true">0{{ forloop.index }}</span>
     <div>
-      {% if page.nav_key == 'home' %}<h3>{% else %}<h2>{% endif %}
-        <a href="{{ prefix | append: 'interests/' | append: topic.slug | append: '/' | relative_url }}">{{ copy.title }} <span aria-hidden="true">→</span></a>
-      {% if page.nav_key == 'home' %}</h3>{% else %}</h2>{% endif %}
-      <p>{{ copy.question }}</p>
-      {% unless page.nav_key == 'home' %}<p>{{ copy.detail }}</p>{% endunless %}
+      <h3><a href="{{ interests | append: topic.slug | append: '/' | relative_url }}">{{ copy.title }}</a></h3>
+      <p>{{ copy.detail }}</p>
     </div>
+  </section>
+  {% endfor %}
+  <section class="research-item">
+    <span class="research-number" aria-hidden="true">04</span>
+    <div>
+      {% if page.lang == 'ja' %}
+      <h3>重力レンズ候補の統計的な検証</h3>
+      <p>LVK の重力レンズ研究グループの共同議長として、国際共同探索を取りまとめています。二つの信号が同じ合体に由来するかどうかを判断するため、別々の合体の信号が偶然似てしまう頻度を調べます。</p>
+      {% else %}
+      <h3>Testing possible lensing events</h3>
+      <p>As co-chair of the LVK Gravitational-Wave Lensing Working Group, I help coordinate searches for lensing. To assess whether two signals could come from the same merger, we estimate how often unrelated signals would look this similar by chance.</p>
+      {% endif %}
+    </div>
+  </section>
+</div>
+{% else %}
+<div class="section-grid">
+  {% for topic in site.data.topics %}
+  {% assign copy = topic[page.lang] %}
+  <article class="card">
+    <h2><a href="{{ interests | append: topic.slug | append: '/' | relative_url }}">{{ copy.title }}</a></h2>
+    <p>{{ copy.question }}</p>
   </article>
   {% endfor %}
+  <article class="card">
+    <h2><a href="{{ interests | append: 'gwtc5-o4b-lensing-incident/' | relative_url }}">{% if page.lang == 'ja' %}GWTC-5／O4b の重力レンズ論文をめぐって{% else %}The GWTC-5/O4b lensing paper{% endif %}</a></h2>
+    <p>{% if page.lang == 'ja' %}統計的な検証や論文の公表方針をめぐる議論を、私自身の経験から振り返ります。{% else %}My account of the debate over statistical validation and publication decisions.{% endif %}</p>
+  </article>
 </div>
+
+<h2 id="{% if page.lang == 'ja' %}最近のハイライト{% else %}recent-highlights{% endif %}">{% if page.lang == 'ja' %}図で見る研究のハイライト{% else %}Recent Highlights{% endif %}</h2>
+<div class="figure-grid">
+  {% for topic in site.data.topics %}
+  {% assign copy = topic[page.lang] %}
+  <figure class="visual-panel">
+    <a href="{{ '/assets/images/' | append: topic.figure | relative_url }}"><img loading="lazy" src="{{ '/assets/images/' | append: topic.figure | relative_url }}" alt="{{ copy.caption | escape }}"></a>
+    <figcaption class="caption"><a href="{{ interests | append: topic.slug | append: '/' | relative_url }}">{{ copy.caption }}</a></figcaption>
+  </figure>
+  {% endfor %}
+</div>
+
+<details>
+  <summary>{% if page.lang == 'ja' %}三つの研究テーマをイラストで見る{% else %}Illustrated guide to the three topics{% endif %}</summary>
+  <div class="figure-grid">
+    {% for topic in site.data.topics %}
+    <figure class="visual-panel">
+      <img loading="lazy" src="{{ '/assets/graphics/' | append: topic.slug | append: '.svg' | relative_url }}" alt="">
+      <figcaption class="caption">{{ topic[page.lang].detail }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</details>
+{% endif %}

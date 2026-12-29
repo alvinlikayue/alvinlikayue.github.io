@@ -6,13 +6,19 @@ permalink: /ja/interests/sky-localization/
 lang: ja
 alternate_url: /interests/sky-localization/
 description: "KAGRA が重力波源の位置推定にどう役立つかを、中性子星連星の合体シミュレーションと天球図を使って解説します。"
+summary:
+  - ["研究テーマ", "国際重力波観測網による重力波源の位置推定"]
+  - ["KAGRA の役割", "重力波の到着時刻や振幅を比較できる検出器の組み合わせが増える"]
+  - ["応用", "望遠鏡による追観測、重力レンズ像を使った位置推定"]
 ---
 
-# 重力波源の位置推定
+<h1 id="重力波源の位置推定"><span id="天空位置推定">重力波源の位置推定</span></h1>
 
 <p class="lead">重力波を捉えたとき、望遠鏡をどこに向ければよいでしょうか。空の広い範囲をくまなく観測するには時間がかかります。光が弱まる前に合体の現場を見つけるには、観測する範囲を早い段階で絞り込む必要があります。</p>
 
-## 日本に検出器があることの意味
+{% include summary.html %}
+
+<h2 id="日本に検出器があることの意味"><span id="なぜ重要か">日本に検出器があることの意味</span></h2>
 
 重力波は、世界各地の検出器にわずかに異なる時刻に届きます。二つの検出器で到着時刻の差を測っても、同じ差を生む方向は天球上に円を描くように広がります。
 
@@ -30,11 +36,13 @@ description: "KAGRA が重力波源の位置推定にどう役立つかを、中
 
 ## 一つの合体を天球図で比べる
 
-同じ模擬信号でも、KAGRA の感度によって重力波源の推定位置はどう変わるでしょうか。星印はシミュレーションで設定した天体の位置、黒い線は確率が50%と90%になる領域の境界です。
-
-{% include sky-maps.html %}
-
-<p class="caption">天球図は<a href="https://arxiv.org/pdf/2604.13580v1#page=8">プレプリント初版の図7</a>から抜粋した、1件の合体の例です。上の棒グラフには、解析を見直した後の出版版に基づき、7,442件の中央値を示しています。</p>
+<div class="split-feature">
+  <div>
+    <p>同じ模擬信号でも、KAGRA の感度によって重力波源の推定位置はどう変わるでしょうか。星印はシミュレーションで設定した天体の位置、黒い線は確率が50%と90%になる領域の境界です。</p>
+    <p class="meta">天球図は<a href="https://arxiv.org/pdf/2604.13580v1#page=8">プレプリント初版の図7</a>から抜粋した、1件の合体の例です。上の棒グラフには、解析を見直した後の出版版に基づき、7,442件の中央値を示しています。</p>
+  </div>
+  {% include sky-maps.html %}
+</div>
 
 <details class="supporting-figures">
   <summary>初版の補足図を見る</summary>
@@ -45,8 +53,18 @@ description: "KAGRA が重力波源の位置推定にどう役立つかを、中
 
 重力レンズ効果で同じ合体から複数の信号が届くと、それぞれの観測結果を組み合わせて、さらに範囲を絞り込めます。候補となる銀河の数が減れば、望遠鏡でどの銀河から調べるかを決めやすくなります。
 
-<div class="link-row">
-  <a href="{{ '/ja/interests/targeted-lensing/#localization' | relative_url }}">複数の重力レンズ像を使った位置推定 →</a>
-  <a href="{{ '/ja/interests/low-latency/' | relative_url }}">重力波の速報配信 →</a>
-  <a href="{{ '/ja/research/' | relative_url }}">主な論文 →</a>
-</div>
+## 代表的な論文
+
+<ul class="list-clean">
+  <li><strong><a href="https://doi.org/10.1103/h9s9-751x">KAGRA の感度と重力波源の位置推定</a></strong><br><span class="meta">中性子星連星の合体を想定し、国際観測網に KAGRA が加わる効果を調べました。</span></li>
+  <li><strong><a href="https://arxiv.org/abs/2604.16561">複数の重力レンズ像を用いた位置推定</a></strong><br><span class="meta">同じ合体から複数の信号が届く場合に、重力波源の位置をどこまで絞れるかを調べました。</span></li>
+  <li><strong><a href="https://arxiv.org/abs/2308.04545">第4次観測期間の重力波速報</a></strong><br><span class="meta">天球図をはじめ、望遠鏡による追観測に必要な速報の性能を評価した論文です。</span></li>
+</ul>
+
+## 関連ページ
+
+<ul class="list-clean">
+  <li><strong><a href="{{ '/ja/interests/targeted-lensing/#localization' | relative_url }}">複数の重力レンズ像を使った位置推定</a></strong></li>
+  <li><strong><a href="{{ '/ja/interests/low-latency/' | relative_url }}">重力波の速報配信</a></strong></li>
+  <li><strong><a href="{{ '/ja/research/#publications' | relative_url }}">主な論文</a></strong></li>
+</ul>

@@ -1,22 +1,18 @@
-const toggle = document.querySelector('.nav-toggle');
-const nav = document.querySelector('.site-nav');
+// The native disclosure keeps the original slide-out menu usable without JS.
+const sidebar = document.querySelector('.sidebar');
 
-if (toggle && nav) {
-  const closeNav = () => toggle.setAttribute('aria-expanded', 'false');
-  toggle.addEventListener('click', () => {
-    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
-  });
+if (sidebar) {
+  const toggle = sidebar.querySelector('summary');
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
-      closeNav();
-      toggle.focus();
+    if (event.key === 'Escape' && sidebar.open) {
+      sidebar.open = false;
+      toggle.focus({ preventScroll: true });
     }
   });
-  document.addEventListener('click', (event) => {
-    if (!toggle.contains(event.target)) closeNav();
-  });
-  nav.addEventListener('focusout', (event) => {
-    if (!nav.contains(event.relatedTarget) && event.relatedTarget !== toggle) closeNav();
-  });
-  toggle.hidden = false;
+
+  const closeOutside = (event) => {
+    if (sidebar.open && !sidebar.contains(event.target)) sidebar.open = false;
+  };
+  document.addEventListener('click', closeOutside);
+  document.addEventListener('focusin', closeOutside);
 }

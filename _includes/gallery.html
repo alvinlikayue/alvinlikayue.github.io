@@ -1,5 +1,5 @@
 {% assign gallery = site.data.galleries[include.name] %}
-<div class="slideshow" data-slideshow data-label="{{ gallery[page.lang] | escape }}">
+<div class="slideshow{% if include.role %} role-slideshow{% endif %}" data-slideshow data-label="{{ gallery[page.lang] | escape }}">
   {% for slide in gallery.slides %}
   {% assign image_path = '/assets/images/' | append: slide.file | relative_url %}
   <figure class="slideshow-slide">

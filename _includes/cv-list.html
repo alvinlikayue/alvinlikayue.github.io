@@ -1,8 +1,10 @@
-<dl class="cv-list">
+{% assign timeline = false %}
+{% if include.section == 'appointments' or include.section == 'education' %}{% assign timeline = true %}{% endif %}
+<dl class="cv-list{% if timeline %} timeline{% endif %}">
   {% for item in site.data.cv[include.section] %}
-  <div>
-    <dt>{{ item.dates[page.lang] }}</dt>
-    <dd>{% if item.title %}<strong lang="en">{{ item.title }}</strong><br>{% endif %}{{ item[page.lang] }}</dd>
+  <div{% if timeline %} class="timeline-item"{% endif %}>
+    <dt class="meta">{{ item.dates[page.lang] }}</dt>
+    <dd>{% if item.title %}<strong lang="en">{{ item.title }}</strong><br><span class="meta">{{ item[page.lang] }}</span>{% else %}<strong>{{ item[page.lang] }}</strong>{% endif %}</dd>
   </div>
   {% endfor %}
 </dl>

@@ -223,5 +223,5 @@ My effort was to move the group toward a different operating model:
 
 <ul class="list-clean">
   <li><strong><a href="{{ '/interests/targeted-lensing/' | relative_url }}">Gravitational-wave lensing research</a></strong><br><span class="meta">Technical background on TESLA, TESLA-X, repeated-signal localization, and observing-run lensing papers.</span></li>
-  <li><strong><a href="{{ '/research/' | relative_url }}">Selected publications</a></strong><br><span class="meta">Journal articles and preprints on gravitational-wave data analysis.</span></li>
+  <li><strong><a href="{{ '/research/#publications' | relative_url }}">Selected publications</a></strong><br><span class="meta">Journal articles and preprints on gravitational-wave data analysis.</span></li>
 </ul>

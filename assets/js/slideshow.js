@@ -11,17 +11,19 @@ document.querySelectorAll('[data-slideshow]').forEach((gallery) => {
   const controls = document.createElement('div');
   controls.className = 'slideshow-controls';
 
-  const button = (text, label, onClick) => {
+  const button = (parent, className, text, label, onClick) => {
     const element = document.createElement('button');
     element.type = 'button';
+    element.className = className;
     element.textContent = text;
     element.setAttribute('aria-label', label);
     element.addEventListener('click', onClick);
-    controls.appendChild(element);
+    parent.appendChild(element);
     return element;
   };
 
   const status = document.createElement('span');
+  status.className = 'sr-only';
   status.setAttribute('aria-live', 'polite');
   status.setAttribute('aria-atomic', 'true');
   const options = [];
@@ -35,18 +37,23 @@ document.querySelectorAll('[data-slideshow]').forEach((gallery) => {
   }
 
   if (named) {
-    slides.forEach((slide, i) => {
-      const label = slide.dataset.option;
-      options.push(button(label, label, () => show(i)));
-    });
-    status.className = 'sr-only';
-    controls.appendChild(status);
     gallery.prepend(controls);
   } else {
-    button('←', ja ? '前の図' : 'Previous figure', () => show(index - 1));
-    controls.appendChild(status);
-    button('→', ja ? '次の図' : 'Next figure', () => show(index + 1));
     gallery.appendChild(controls);
+    button(controls, 'slideshow-nav', '‹', ja ? '前の図' : 'Previous figure', () => show(index - 1));
+  }
+
+  const choices = document.createElement('div');
+  choices.className = named ? 'map-options' : 'slideshow-dots';
+  controls.append(choices, status);
+  slides.forEach((slide, i) => {
+    const text = slide.dataset.option || '';
+    const label = text || (ja ? `全${slides.length}枚のうち${i + 1}枚目を表示` : `Show figure ${i + 1} of ${slides.length}`);
+    options.push(button(choices, named ? 'button' : 'slideshow-dot', text, label, () => show(i)));
+  });
+
+  if (!named) {
+    button(controls, 'slideshow-nav', '›', ja ? '次の図' : 'Next figure', () => show(index + 1));
   }
 
   gallery.addEventListener('keydown', (event) => {
@@ -55,7 +62,7 @@ document.querySelectorAll('[data-slideshow]').forEach((gallery) => {
     const onImage = event.target.closest('.slideshow-slide');
     show(index + (event.key === 'ArrowLeft' ? -1 : 1));
     if (onImage) slides[index].querySelector('a').focus({ preventScroll: true });
-    else if (named) options[index].focus({ preventScroll: true });
+    else if (options.includes(event.target)) options[index].focus({ preventScroll: true });
   });
   show(0);
 });

@@ -1,16 +1,14 @@
-<div class="contact-block">
-  <a class="email" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
-  {% if page.lang == 'ja' %}
-  <p><strong>{{ site.author.name_ja }}（Alvin Ka Yue Li）</strong><br>東京大学大学院理学系研究科附属<wbr>ビッグバン宇宙国際研究センター（RESCEU）<br>特任助教</p>
-  {% else %}
-  <p><strong>Alvin Ka Yue Li</strong><br>Project Assistant Professor<br>Research Center for the Early Universe (RESCEU)<br>Graduate School of Science, The University of Tokyo</p>
-  {% endif %}
-</div>
-
-<h2>{% if page.lang == 'ja' %}研究者情報{% else %}Academic profiles{% endif %}</h2>
-<ul class="profile-links">
-  <li><a href="https://researchmap.jp/alvinli?lang={{ page.lang }}">researchmap <span aria-hidden="true">↗</span></a></li>
-  <li><a href="https://orcid.org/0000-0001-6728-6523">ORCID · 0000-0001-6728-6523 <span aria-hidden="true">↗</span></a></li>
-  <li><a href="https://github.com/alvinlikayue">GitHub · alvinlikayue <span aria-hidden="true">↗</span></a></li>
-  <li><a href="https://croucher.org.hk/en/fellows-and-scholars/alvin-li">Croucher Foundation <span aria-hidden="true">↗</span></a></li>
+<ul class="list-clean">
+  <li><strong>{% if page.lang == 'ja' %}メールアドレス{% else %}Email{% endif %}</strong><br><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
+  <li><strong>researchmap</strong><br><a href="https://researchmap.jp/alvinli?lang={{ page.lang }}">researchmap.jp/alvinli</a></li>
+  <li><strong>{% if page.lang == 'ja' %}Croucher Foundation のプロフィール{% else %}Croucher profile{% endif %}</strong><br><a href="https://croucher.org.hk/en/fellows-and-scholars/alvin-li">croucher.org.hk/en/fellows-and-scholars/alvin-li</a></li>
+  <li><strong>ORCID</strong><br><a href="https://orcid.org/0000-0001-6728-6523">orcid.org/0000-0001-6728-6523</a></li>
+  <li><strong>GitHub</strong><br><a href="https://github.com/alvinlikayue">github.com/alvinlikayue</a></li>
+  <li>
+    {% if page.lang == 'ja' %}
+    <strong>{{ site.author.name_ja }}（Alvin Ka Yue Li）</strong><br>東京大学大学院理学系研究科附属<wbr>ビッグバン宇宙国際研究センター（RESCEU）特任助教
+    {% else %}
+    <strong>Alvin Ka Yue Li</strong><br>Project Assistant Professor<br>Research Center for the Early Universe (RESCEU)<br>Graduate School of Science, The University of Tokyo
+    {% endif %}
+  </li>
 </ul>

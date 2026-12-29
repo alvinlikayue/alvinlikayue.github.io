@@ -102,7 +102,7 @@ site layout. No example entries have been published.
 
 The English and Japanese versions of each page have matching `nav_key` values.
 Set `lang` to `en` or `ja` and point `alternate_url` to the other page's published
-path. The Research and Publications sections keep their original URLs at
+path. The Interests and Research sections keep their original URLs at
 `/interests/` and `/research/`, with equivalent paths under `/ja/`.
 
 Edit the shared content in `_data/` to update both languages at once.
@@ -120,6 +120,6 @@ Navigation and blog defaults live in `_config.yml`. Shared markup lives in
 `_layouts/` and `_includes/`. The stylesheet in `assets/css/style.css` covers
 desktop, mobile and print. Research illustrations live in `assets/graphics/`.
 The menu and figure controls use `assets/js/navigation.js` and
-`assets/js/slideshow.js`. Without JavaScript the links and figures remain visible.
+`assets/js/slideshow.js`. Without JavaScript the slide-out menu still opens and the galleries show every figure.
 
 This README and the local `reference/` directory are excluded from the build.

@@ -45,11 +45,12 @@ The Croucher Foundation supported my [research on the distant universe through g
 
 {% include cv-list.html section="awards" %}
 
-<h2 id="teaching">Mentoring and presentations</h2>
+<h2 id="teaching"><span id="mentoring">Mentoring and presentations</span></h2>
 
 I have mentored or co-mentored more than fourteen undergraduate and postgraduate researchers at CUHK, RESCEU and other institutions. See my [teaching and mentoring record]({{ '/teaching/#mentoring' | relative_url }}).
 
 I have given more than twenty conference, workshop and seminar presentations. These include invited talks at LVK Collaboration Meetings, the Gravitational Wave Research Exchange Meeting, the RESCEU Physics Seminar, CUHK and LIGO SURF, and contributed presentations at JGRG, APS April Meetings and LISA Sprint.
+{: #presentations}
 
 <h2 id="identifiers">Research identifiers</h2>
 

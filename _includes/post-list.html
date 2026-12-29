@@ -1,11 +1,12 @@
 {% assign posts = site.posts | where: 'lang', page.lang %}
 {% if posts.size > 0 %}
-<div class="post-list">
+<div class="section-grid post-list">
   {% for post in posts %}
-  <article>
-    <time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{% if page.lang == 'ja' %}{{ post.date | date: "%Y年%-m月%-d日" }}{% else %}{{ post.date | date: "%B %-d, %Y" }}{% endif %}</time>
+  <article class="card">
+    <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{% if page.lang == 'ja' %}{{ post.date | date: "%Y年%-m月%-d日" }}{% else %}{{ post.date | date: "%B %-d, %Y" }}{% endif %}</time></p>
     <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
     {% if post.description and post.description != empty %}<p>{{ post.description | escape }}</p>{% endif %}
+    <a href="{{ post.url | relative_url }}">{% if page.lang == 'ja' %}記事を読む{% else %}Read post{% endif %} &rarr;</a>
   </article>
   {% endfor %}
 </div>

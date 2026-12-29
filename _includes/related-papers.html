@@ -1,0 +1,10 @@
+<ul class="list-clean">
+  {% for paper in site.data.publications %}
+  {% if paper.topic == "targeted-lensing" %}
+  <li>
+    <strong><a href="https://arxiv.org/abs/{{ paper.arxiv }}">{% if page.lang == 'ja' %}{{ paper.ja_title | escape }}{% else %}{{ paper.title | escape }}{% endif %}</a></strong>
+    <br><span class="meta">{{ paper[page.lang] | escape }}</span>
+  </li>
+  {% endif %}
+  {% endfor %}
+</ul>
