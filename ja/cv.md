@@ -24,7 +24,7 @@ description: "李 嘉譽（Alvin Ka Yue Li）の職歴、学歴、国際共同�
 
 {% include cv-list.html section="education" %}
 
-[博士論文（Caltech、2024年）](https://researchmap.jp/alvinli/published_papers/53389565)
+[博士論文（Caltech、2024年）](https://researchmap.jp/alvinli/published_papers/53389565?lang=ja)
 
 <h2 id="service"><span id="サービス">国際共同研究・学術活動</span></h2>
 
@@ -34,11 +34,11 @@ description: "李 嘉譽（Alvin Ka Yue Li）の職歴、学歴、国際共同�
 
 **[Croucher Postdoctoral Fellowship](https://croucher.org.hk/en/fellows-and-scholars/alvin-li)**（2024年9月〜2026年8月）
 
-[重力波の重力レンズ効果とマルチメッセンジャー天文学を用いて遠方の宇宙を探る研究](https://researchmap.jp/alvinli/research_projects/53389938)に対し、香港の Croucher Foundation から助成を受けました。
+香港の Croucher Foundation から助成を受け、研究代表者として[重力波の重力レンズ効果とマルチメッセンジャー天文学を用いて初期宇宙を探る研究](https://researchmap.jp/alvinli/research_projects/53389938?lang=ja)に取り組みました。
 
 <details>
   <summary>フェローシップの内容</summary>
-  <p>香港以外の地域で自然科学・医学・工学分野の研究に専念する博士研究員を対象に、年間48,240米ドルの生活費のほか、渡航費や着任時の一時金などを支給する制度です。</p>
+  <p>東京大学 RESCEU で2年間、研究に専念するための助成を受けました。生活費のほか、渡航費や着任時の一時金も含まれていました。</p>
 </details>
 
 <h2 id="awards"><span id="受賞">受賞・奨学金採択歴</span></h2>
@@ -47,7 +47,7 @@ description: "李 嘉譽（Alvin Ka Yue Li）の職歴、学歴、国際共同�
 
 <h2 id="teaching"><span id="メンタリング">学生指導・講演</span></h2>
 
-香港中文大学、東京大学をはじめとする各国の大学・研究機関で、14名以上の学部生・大学院生の重力波研究を指導・共同指導しました。[教育活動と学生指導の記録]({{ '/ja/teaching/#mentoring' | relative_url }})
+香港中文大学や東京大学 RESCEU などで、[学部生・大学院生{{ site.data.mentoring | size }}名以上の重力波研究]({{ '/ja/teaching/#mentoring' | relative_url }})を指導・共同指導してきました。
 
 LVK の共同研究会議、重力波研究交流会、RESCEU の物理セミナー、香港中文大学、LIGO SURF などで招待講演を行いました。JGRG、米国物理学会（APS）4月会合、LISA Sprint での発表を含め、学会や研究会などでの発表は20件以上です。
 {: id="発表"}

@@ -12,7 +12,7 @@ description: "Explore how Alvin Ka Yue Li searches for lensed gravitational wave
 
 <p class="lead">When two black holes or neutron stars merge, their gravitational waves carry clues to the masses of the objects and their distance from Earth. I develop methods to find those waves in noisy data and work with observers to locate the source.</p>
 
-Within the LIGO–Virgo–KAGRA (LVK) Collaboration, I help coordinate searches for signs of gravitational lensing. We also study how often signals from two unrelated events can look like images of the same merger.
+I co-chair two groups in the LIGO–Virgo–KAGRA (LVK) Collaboration. I represent KAGRA in the group responsible for [real-time detection and alerts]({{ '/interests/low-latency/' | relative_url }}). In the [lensing group]({{ '/interests/targeted-lensing/#lvk' | relative_url }}), we test whether signals arriving at different times could be images of the same merger.
 {: #research-in-practice}
 
 {% include topics.html %}

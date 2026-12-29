@@ -22,7 +22,7 @@
     <div class="pub-links">
       {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">DOI</a>{% endif %}
       <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv:{{ paper.arxiv }}</a>
-      {% if paper.record %}<a href="{{ paper.record }}">researchmap</a>{% endif %}
+      {% if paper.record %}<a href="{{ paper.record }}?lang={{ page.lang }}" aria-label="researchmap — {% if page.lang == 'ja' and paper.ja_title %}{{ paper.ja_title | escape }}{% else %}{{ paper.title | escape }}{% endif %}">researchmap</a>{% endif %}
       <a href="{{ overview | relative_url }}">{% if page.lang == 'ja' %}研究解説{% else %}Research overview{% endif %} <span aria-hidden="true">→</span></a>
     </div>
   </article>

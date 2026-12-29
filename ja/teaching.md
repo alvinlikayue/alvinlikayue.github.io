@@ -107,7 +107,7 @@ summary:
 
 <h2 id="mentoring"><span id="メンタリング">学生指導</span></h2>
 
-香港中文大学や東京大学 RESCEU などで、14名以上の学部生・大学院生の重力波研究を指導してきました。
+香港中文大学や東京大学 RESCEU などで、重力波研究を指導・共同指導した学生のうち、{{ site.data.mentoring | size }}名を紹介します。
 
 {% include mentoring.html %}
 
@@ -116,7 +116,7 @@ summary:
 <div class="section-grid">
   <article class="featured-publication">
     <h3>特殊相対論入門</h3>
-    <p class="meta">2017〜2018年 · Alvin K. Y. Li、Y. Y. Pang 共著</p>
+    <p class="meta">Alvin K. Y. Li、Y. Y. Pang 共著 · 香港中文大学物理学科 · 2018年8月</p>
     <a href="https://www.phy.cuhk.edu.hk/elearning/Phy_GE/articles/Relativity/relativity-book.pdf">『NSS Physics Insight』を読む（英語・PDF）</a>
   </article>
 </div>
@@ -130,15 +130,15 @@ summary:
 
 <div class="section-grid">
   <article class="featured-publication">
-    <h3>ブラックホールの撮影</h3>
-    <p class="meta">2019年4月 · 香港中文大学 公開講演</p>
-    <a href="https://www.phy.cuhk.edu.hk/outreach/popular_science/blackhole/blackhole_photo.pdf">講演資料を読む（PDF）</a>
+    <h3>ブラックホールの撮影 ― 科学者が初めて捉えたブラックホールの画像</h3>
+    <p class="meta">李嘉譽、梁寶建、梁凱迪 編 · 香港中文大学 公開講演 · 2019年4月</p>
+    <a href="https://www.phy.cuhk.edu.hk/outreach/popular_science/blackhole/blackhole_photo.pdf">講演資料を読む（繁体字中国語・PDF）</a>
   </article>
 </div>
 
 <div class="split-feature reverse">
   <div>
-    <p>Leung Po Kin 博士の公開講演で司会を務め、高校生向けの解説冊子を作りました。脱出速度や重力赤方偏移から出発し、電波望遠鏡を組み合わせて M87 銀河のブラックホールを撮影した仕組みを紹介しています。</p>
+    <p>香港中文大学の公開講座「物理之美」で、梁寶建（Po Kin Leung）博士が講演し、私が司会を務めました。学生や一般の方に向けて共同で編集したこの資料では、イベント・ホライズン・テレスコープが世界各地の電波望遠鏡を使って M87 銀河のブラックホールを撮影した仕組みを解説しています。</p>
   </div>
   {% include gallery.html name="blackhole" %}
 </div>

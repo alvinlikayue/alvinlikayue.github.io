@@ -5,10 +5,10 @@ nav_key: interests
 permalink: /ja/interests/low-latency/
 lang: ja
 alternate_url: /interests/low-latency/
-description: "重力波を検出してから世界の観測者に速報が届くまでの流れと、KAGRA の観測データを速報システムに組み込む取り組みを紹介します。"
+description: "LVK が重力波をリアルタイムで検出し、世界の観測者に速報を届ける仕組みと、KAGRA 側の共同代表としての役割を紹介します。"
 summary:
-  - ["役割", "LVK 低遅延アラート・電磁波追観測グループ 共同議長（KAGRA 代表）"]
-  - ["担当範囲", "重力波の検出、解析結果の検証、速報の配信"]
+  - { label: "役割", roles: [alerts] }
+  - ["担当範囲", "LVK の重力波検出・速報配信システムの開発、検証、運用に関わるチームの調整"]
   - ["目的", "重力波に伴う光を望遠鏡ですばやく捉えること"]
 ---
 
@@ -16,7 +16,7 @@ summary:
 
 <p class="lead">中性子星の合体で生じる光は、時間とともに急速に暗くなることがあります。望遠鏡がその光を捉えるには、重力波を検出した直後に、いつ、どの方向で、どんな天体が合体したのかを知る必要があります。</p>
 
-私は LIGO–Virgo–KAGRA（LVK）の低遅延アラート・電磁波追観測グループで、KAGRA を代表して共同議長を務めています。日本の KAGRA のデータを国際観測網の速報システムに組み込むため、解析や検証を担当するチームの調整にあたっています。
+LIGO–Virgo–KAGRA（LVK）の低遅延アラート・電磁波追観測グループで、KAGRA 側の共同代表を務めています。重力波をリアルタイムで検出し、速報を配信するシステムの開発・運用に携わる国際チームを取りまとめています。日本の重力波望遠鏡 KAGRA のデータをこのシステムに組み込み、性能を検証することも私の仕事の一つです。
 
 {% include summary.html %}
 
@@ -45,6 +45,8 @@ summary:
 [重力波速報の利用ガイド（英語）](https://rtd.igwn.org/projects/userguide/en/stable/analysis/inference.html)には、第3次観測期間のデータを使った模擬試験（O3 Mock Data Challenge）で、この三つの指標の性能を調べた結果が掲載されています。
 
 <h2 id="関連論文"><span id="代表的な論文">関連論文</span></h2>
+
+[重力波探索ソフトウェア GstLAL のリアルタイム検出性能](https://arxiv.org/abs/2305.05625)や、[中性子星連星が合体する前に速報を出す方法](https://arxiv.org/abs/2008.04288)について、共同研究の成果を論文にまとめました。
 
 <ul class="list-clean">
   <li><a href="https://arxiv.org/abs/2308.04545">第4次観測期間（O4）に向けた速報システムの性能評価</a></li>

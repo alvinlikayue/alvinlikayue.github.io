@@ -24,7 +24,7 @@ description: "Alvin Ka Yue Li’s appointments, education, collaboration roles, 
 
 {% include cv-list.html section="education" %}
 
-[Doctoral thesis, Caltech (2024)](https://researchmap.jp/alvinli/published_papers/53389565)
+[Doctoral thesis, Caltech (2024)](https://researchmap.jp/alvinli/published_papers/53389565?lang=en)
 
 <h2 id="service">Collaboration roles and service</h2>
 
@@ -34,11 +34,11 @@ description: "Alvin Ka Yue Li’s appointments, education, collaboration roles, 
 
 **[Croucher Postdoctoral Fellowship](https://croucher.org.hk/en/fellows-and-scholars/alvin-li)**, September 2024 – August 2026
 
-The Croucher Foundation supported my [research on the distant universe through gravitational-wave lensing and multi-messenger astronomy](https://researchmap.jp/alvinli/research_projects/53389938).
+As principal investigator, I [studied the early universe through gravitational-wave lensing and multi-messenger astronomy](https://researchmap.jp/alvinli/research_projects/53389938?lang=en).
 
 <details>
   <summary>Fellowship support</summary>
-  <p>The fellowship supported full-time postdoctoral research in natural sciences, medicine or technology outside Hong Kong. It provided an annual maintenance allowance of US$48,240, airfare, a one-time arrival allowance and other support.</p>
+  <p>The Croucher Foundation supported two years of full-time postdoctoral research at RESCEU in Tokyo. The fellowship covered living expenses, travel and relocation.</p>
 </details>
 
 <h2 id="awards">Awards and fellowships</h2>
@@ -47,9 +47,9 @@ The Croucher Foundation supported my [research on the distant universe through g
 
 <h2 id="teaching"><span id="mentoring">Mentoring and presentations</span></h2>
 
-I have mentored or co-mentored more than fourteen undergraduate and postgraduate researchers at CUHK, RESCEU and other institutions. See my [teaching and mentoring record]({{ '/teaching/#mentoring' | relative_url }}).
+I have mentored or co-mentored [at least {{ site.data.mentoring | size }} undergraduate and graduate students]({{ '/teaching/#mentoring' | relative_url }}) on gravitational-wave research projects at CUHK, RESCEU and other institutions.
 
-I have given more than twenty conference, workshop and seminar presentations. These include invited talks at LVK Collaboration Meetings, the Gravitational Wave Research Exchange Meeting, the RESCEU Physics Seminar, CUHK and LIGO SURF, and contributed presentations at JGRG, APS April Meetings and LISA Sprint.
+I have given at least 20 presentations, including invited talks at LVK meetings, the Gravitational Wave Research Exchange Meeting, the RESCEU Physics Seminar, CUHK and LIGO SURF. I have also presented at JGRG, APS April Meetings and LISA Sprint.
 {: #presentations}
 
 <h2 id="identifiers">Research identifiers</h2>

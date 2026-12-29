@@ -8,13 +8,13 @@ alternate_url: /ja/research/
 description: "Selected publications by Alvin Ka Yue Li on KAGRA, gravitational-wave lensing, TESLA and TESLA-X, with links to the journal articles and preprints."
 summary:
   - ["Primary areas", "Low-latency detection, gravitational-wave lensing, sky localization"]
-  - ["Collaboration role", "KAGRA co-chair, LVK Low-Latency Alert and Electromagnetic Follow-up Group", "Co-chair, LVK Gravitational-Wave Lensing Working Group"]
-  - ["Methods", "TESLA/TESLA-X, GstLAL workflows, targeted searches, cross-event inference"]
+  - { label: "LVK roles", roles: [alerts, lensing] }
+  - ["Methods", "Targeted searches with TESLA and TESLA-X, real-time analysis with GstLAL, joint analysis of multiple signals"]
 ---
 
 # Research
 
-<p class="lead">My research asks how to find faint gravitational waves and how to locate their sources. The papers below cover targeted searches, the effect of KAGRA on sky localization and the use of repeated signals from a single merger.</p>
+<p class="lead">How quickly can we tell astronomers where a merger occurred? Could a faint signal be a second image of a merger we have already seen? I develop methods to answer both questions using data from gravitational-wave detectors around the world.</p>
 
 <a href="#publications">Jump to selected publications</a>
 
@@ -27,7 +27,7 @@ summary:
 <h2 id="publications"><span id="selected-publications">Selected Publications</span></h2>
 
 <div class="link-row">
-  <a href="https://researchmap.jp/alvinli?lang=en">Full list on researchmap ↗</a>
+  <a href="https://researchmap.jp/alvinli/published_papers?lang=en">Publications on researchmap ↗</a>
   <a href="{{ '/interests/' | relative_url }}">Explore the research →</a>
 </div>
 

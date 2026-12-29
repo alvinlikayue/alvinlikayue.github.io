@@ -107,7 +107,7 @@ I’ve helped organize and teach Gravitational Wave Open Data Workshops in Tokyo
 
 <h2 id="mentoring">Research mentoring</h2>
 
-I have mentored or co-mentored more than fourteen undergraduate and postgraduate researchers on gravitational-wave projects at CUHK, RESCEU and other institutions.
+The table lists {{ site.data.mentoring | size }} students I have mentored or co-mentored on gravitational-wave research projects at CUHK, RESCEU and other institutions.
 
 {% include mentoring.html %}
 
@@ -116,8 +116,8 @@ I have mentored or co-mentored more than fourteen undergraduate and postgraduate
 <div class="section-grid">
   <article class="featured-publication">
     <h3>NSS Physics Insight — A Short Introduction to Special Relativity</h3>
-    <p class="meta">Alvin K. Y. Li and Y. Y. Pang · 2017–2018</p>
-    <a href="https://www.phy.cuhk.edu.hk/elearning/Phy_GE/articles/Relativity/relativity-book.pdf">Read the textbook (PDF)</a>
+    <p class="meta">Alvin K. Y. Li and Y. Y. Pang · CUHK Physics · August 2018</p>
+    <a href="https://www.phy.cuhk.edu.hk/elearning/Phy_GE/articles/Relativity/relativity-book.pdf">Read the textbook (English, PDF)</a>
   </article>
 </div>
 
@@ -131,15 +131,15 @@ I have mentored or co-mentored more than fourteen undergraduate and postgraduate
 
 <div class="section-grid">
   <article class="featured-publication">
-    <h3>Imaging a Black Hole: The First Image Captured by Scientists</h3>
-    <p class="meta">CUHK Physics · April 2019</p>
-    <a href="https://www.phy.cuhk.edu.hk/outreach/popular_science/blackhole/blackhole_photo.pdf">Read the lecture notes (PDF)</a>
+    <h3>Imaging a Black Hole – The First Image of a Black Hole</h3>
+    <p class="meta">Edited by Alvin K. Y. Li, P. K. Leung and H. T. Leung · CUHK Physics · April 2019</p>
+    <a href="https://www.phy.cuhk.edu.hk/outreach/popular_science/blackhole/blackhole_photo.pdf">Read the lecture notes (Traditional Chinese, PDF)</a>
   </article>
 </div>
 
 <div class="split-feature reverse">
   <div>
-    <p>I hosted Dr. Po Kin Leung’s public lecture and prepared a booklet for high school students. It traces the physics from escape velocity and gravitational redshift to the interferometry behind the Event Horizon Telescope’s image of the black hole in M87.</p>
+    <p>I hosted Dr. Po Kin Leung’s talk in CUHK’s <em>The Beauty of Physics</em> public lecture series and co-edited these notes for students and the public. They explain how the Event Horizon Telescope combined observations from radio telescopes around the world to image the black hole in M87.</p>
   </div>
   {% include gallery.html name="blackhole" %}
 </div>

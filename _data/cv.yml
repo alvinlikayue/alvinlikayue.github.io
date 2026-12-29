@@ -2,10 +2,10 @@ appointments:
   - en: Project Assistant Professor, Research Center for the Early Universe (RESCEU), The University of Tokyo
     ja: 東京大学大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU）特任助教
     dates: { en: "Sep 2026 – present", ja: "2026年9月〜現在" }
-  - en: Visiting Collaborative Researcher, Research Center for the Early Universe, The University of Tokyo
+  - en: Postdoctoral Researcher, Research Center for the Early Universe, The University of Tokyo
     ja: 東京大学大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU）客員共同研究員
     dates: { en: "Sep 2024 – Aug 2026", ja: "2024年9月〜2026年8月" }
-  - en: Researcher, The Chinese University of Hong Kong
+  - en: Postdoctoral Researcher, Department of Physics, The Chinese University of Hong Kong
     ja: 香港中文大学 研究員
     dates: { en: "Jun – Aug 2024", ja: "2024年6月〜8月" }
 education:
@@ -19,17 +19,21 @@ education:
     ja: 香港中文大学 学士（物理学）
     dates: { en: "Sep 2015 – Aug 2019", ja: "2015年9月〜2019年8月" }
 service:
-  - en: Co-chair, LVK Gravitational-Wave Lensing Working Group
-    ja: LVK 重力レンズ研究グループ 共同議長
-    dates: { en: "Sep 2026 – present", ja: "2026年9月〜現在" }
-  - en: KAGRA co-chair, LVK Low-Latency Alert and Electromagnetic Follow-up Group
-    ja: LVK 低遅延アラート・電磁波追観測グループ 共同議長（KAGRA 代表）
-    dates: { en: "Feb 2025 – present", ja: "2025年2月〜現在" }
-  - en: Co-organizer and lecturer, Gravitational Wave Open Data Workshop, Tokyo
-    ja: 重力波オープンデータワークショップ（東京）共同主催・講師
+  - lvk_role: lensing
+    en: Co-chair of the LVK Gravitational-Wave Lensing Working Group
+    ja: LVK 重力レンズ研究グループ 共同代表
+    dates: { en: "September 2026 – present", ja: "2026年9月〜現在" }
+    record: https://researchmap.jp/alvinli/committee_memberships/54965189
+  - lvk_role: alerts
+    en: KAGRA co-chair of the LVK Low-Latency Alert and Electromagnetic Follow-up Group
+    ja: LVK 低遅延アラート・電磁波追観測グループ 共同代表（KAGRA 側）
+    dates: { en: "February 2025 – present", ja: "2025年2月〜現在" }
+    record: https://researchmap.jp/alvinli/committee_memberships/53190863
+  - en: Co-organizer, lecturer and mentor, Gravitational Wave Open Data Workshop, Tokyo
+    ja: 重力波オープンデータワークショップ（東京）共同企画・講師・実習指導
     dates: { en: "25 Apr 2026", ja: "2026年4月25日" }
   - en: Editorial team chair, LVK O4b lensing paper
-    ja: LVK 第4次観測期間（O4b）の重力レンズ論文 編集チーム責任者
+    ja: LVK の O4b 重力レンズ論文 編集チーム責任者
     dates: { en: "2025–2026", ja: "2025〜2026年" }
   - en: Host supervisor, CUHK–UTokyo Summer Undergraduate Research Exchange Programme
     ja: 香港中文大学・東京大学 学部生夏季研究交流プログラム 受入指導教員
@@ -43,7 +47,7 @@ service:
 awards:
   - title: Best Presentation Award
     en: 33rd Workshop on General Relativity and Gravitation in Japan (JGRG)
-    ja: 第33回日本一般相対論・重力研究会（JGRG）
+    ja: 第33回「一般相対論と重力」研究会（JGRG33）
     dates: { en: "Dec 2024", ja: "2024年12月" }
   - title: Croucher Postdoctoral Fellowship
     en: Croucher Foundation
@@ -69,7 +73,7 @@ awards:
     en: The Chinese University of Hong Kong
     ja: 香港中文大学
     dates: { en: "Aug 2019", ja: "2019年8月" }
-  - title: LIGO Summer Undergraduate Research Fellowship
+  - title: LIGO Summer Undergraduate Research Fellowship (SURF)
     en: California Institute of Technology
     ja: カリフォルニア工科大学
     dates: { en: "Jun 2018", ja: "2018年6月" }

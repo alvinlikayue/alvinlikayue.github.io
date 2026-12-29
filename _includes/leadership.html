@@ -1,19 +1,10 @@
 <ul class="list-clean">
+  {% assign roles = site.data.cv.service | where_exp: "item", "item.lvk_role" | reverse %}
+  {% for role in roles %}
   <li>
-    {% if page.lang == 'ja' %}
-    <strong>低遅延アラート・電磁波追観測グループ 共同議長（KAGRA 代表）</strong>
-    <br><span class="meta" lang="en">LVK Low-Latency Alert and Electromagnetic Follow-up Group</span>
-    {% else %}
-    <strong>KAGRA co-chair</strong>
-    <br><span class="meta">LVK Low-Latency Alert and Electromagnetic Follow-up Group</span>
-    {% endif %}
+    <strong>{{ role[page.lang] }}</strong>
+    {% if page.lang == 'ja' %}<br><span class="meta" lang="en">{{ role.en }}</span>{% endif %}
+    <br><span class="meta">{{ role.dates[page.lang] }} · <a href="{{ role.record }}?lang={{ page.lang }}" aria-label="researchmap — {{ role[page.lang] | escape }}">researchmap</a></span>
   </li>
-  <li>
-    {% if page.lang == 'ja' %}
-    <strong>重力レンズ研究グループ 共同議長</strong>
-    {% else %}
-    <strong>Co-chair</strong>
-    {% endif %}
-    <br><span class="meta" lang="en">LVK Gravitational-Wave Lensing Working Group</span>
-  </li>
+  {% endfor %}
 </ul>

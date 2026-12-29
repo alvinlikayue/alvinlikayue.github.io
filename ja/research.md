@@ -8,13 +8,13 @@ alternate_url: /research/
 description: "李 嘉譽（Alvin Ka Yue Li）の主な論文。KAGRA による重力波源の位置推定、重力レンズ効果の探索、TESLA・TESLA-X の研究成果を日本語で紹介します。"
 summary:
   - ["専門分野", "重力波の速報配信、重力レンズ効果、重力波源の位置推定"]
-  - ["国際共同研究", "LVK 低遅延アラート・電磁波追観測グループ 共同議長（KAGRA 代表）", "LVK 重力レンズ研究グループ 共同議長"]
-  - ["解析手法", "TESLA・TESLA-X による探索、GstLAL を使ったデータ解析、複数の信号を用いた推定"]
+  - { label: "国際共同研究での役割", roles: [alerts, lensing] }
+  - ["解析手法", "TESLA・TESLA-X による探索、GstLAL を使ったリアルタイム解析、複数の信号を組み合わせた解析"]
 ---
 
 <h1 id="研究論文"><span id="研究">研究・論文</span></h1>
 
-<p class="lead">見逃しやすい微弱な重力波をどう捉えるか。その信号がどこから来たのかをどう突き止めるか。この二つの問いに取り組んだ研究を紹介します。</p>
+<p class="lead">連星が合体した場所をどれだけ早く観測者に知らせられるか。かすかな信号は、すでに観測した合体のもう一つの重力レンズ像なのか。世界各地の重力波望遠鏡のデータを使って、この二つの問いに答えるための解析手法を開発しています。</p>
 
 <a href="#publications">主な論文へ</a>
 
@@ -27,7 +27,7 @@ summary:
 <h2 id="publications"><span id="代表的な出版物"><span id="主な論文">主な論文</span></span></h2>
 
 <div class="link-row">
-  <a href="https://researchmap.jp/alvinli?lang=ja">論文一覧（researchmap）↗</a>
+  <a href="https://researchmap.jp/alvinli/published_papers?lang=ja">論文一覧（researchmap）↗</a>
   <a href="{{ '/ja/interests/' | relative_url }}">研究テーマを見る →</a>
 </div>
 

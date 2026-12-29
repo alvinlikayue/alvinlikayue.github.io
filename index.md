@@ -13,7 +13,7 @@ description: "Alvin Ka Yue Li, Project Assistant Professor at RESCEU, University
   <div>
     <p class="eyebrow">Gravitational-wave data analysis</p>
     <h1>Alvin Ka Yue Li</h1>
-    <p class="lead">Project Assistant Professor at the Research Center for the Early Universe, University of Tokyo, working on gravitational-wave data analysis, low-latency detection, sky localization, and gravitational-wave lensing.</p>
+    <p class="lead">I’m a Project Assistant Professor at the Research Center for the Early Universe (RESCEU), The University of Tokyo. I develop methods to detect gravitational waves in real time, locate their sources and search for signs of gravitational lensing.</p>
     <div class="hero-actions">
       <a class="button" href="{{ '/about/' | relative_url }}">About</a>
       <a class="button" href="{{ '/research/' | relative_url }}">Research</a>
@@ -32,7 +32,7 @@ description: "Alvin Ka Yue Li, Project Assistant Professor at RESCEU, University
 <div class="section-grid">
   <article class="card">
     <h3>Appointments</h3>
-    <p>Project Assistant Professor at the University of Tokyo since September 2026. Previously a researcher at CUHK.</p>
+    <p>I took up my current post in September 2026 after postdoctoral research at The Chinese University of Hong Kong and RESCEU.</p>
     <a aria-label="Learn more about appointments" href="{{ '/about/' | relative_url }}">Learn more</a>
   </article>
   <article class="card">
@@ -59,7 +59,7 @@ description: "Alvin Ka Yue Li, Project Assistant Professor at RESCEU, University
 
 ## Collaboration Leadership
 
-<p>Within the LIGO–Virgo–KAGRA (LVK) Collaboration, I work with teams that issue rapid alerts to astronomers and search for evidence of gravitational lensing.</p>
+<p>I co-chair two groups in the LIGO–Virgo–KAGRA (LVK) Collaboration. One develops and operates the system that alerts astronomers to gravitational-wave signals in real time. The other looks for signs of gravitational lensing, such as multiple signals from a single merger.</p>
 
 {% include leadership.html %}
 

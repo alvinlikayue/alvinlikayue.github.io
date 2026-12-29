@@ -5,27 +5,27 @@
     caption: The TESLA targeted search workflow
     title: Gravitational lensing
     question: How can we find a faint second signal from a merger we have already detected?
-    detail: I developed TESLA and led the development of TESLA-X. Both methods use the properties of a known merger to search for weaker images that a broad search might miss.
+    detail: I developed TESLA and led the development of TESLA-X. Both use the properties of a known merger to search for fainter images. TESLA-X also uses simulations to give more weight to the waveforms we expect to see.
   ja:
     work: TESLA・TESLA-X
     caption: TESLA で微弱な信号を探す手順
     title: 重力レンズ効果
     question: 同じ合体から届いたもう一つの信号が、雑音に埋もれていたら？
-    detail: すでに捉えた信号から連星の質量などを推定し、探す波形を絞り込みます。この考えをもとに探索手法 TESLA を考案し、後継の TESLA-X の開発を主導しました。
+    detail: すでに捉えた信号から連星の質量などを推定し、探す波形を絞り込む手法 TESLA を考案しました。私が開発を主導した TESLA-X では、シミュレーションで予測した波形の分布に基づいて、候補に重みを付けます。
 - slug: low-latency
   figure: kagra_antenna_pattern_2604_13580.png
   en:
-    work: KAGRA rapid-alert integration
+    work: Real-time detection and alerts in the LVK Collaboration
     caption: How detector sensitivity varies with direction
     title: Rapid alerts
     question: How can we alert astronomers in time to catch the fading light from a merger?
-    detail: I help integrate KAGRA into the LVK rapid-alert system. We replay data and add simulated signals to test the entire route from a candidate detection to a public alert.
+    detail: I help coordinate the development and operation of the LVK alert system. We add simulated signals to recorded detector data to measure how quickly and accurately we can alert observers.
   ja:
-    work: 重力波速報システムへの KAGRA の参加
+    work: LVK の重力波リアルタイム検出・速報配信システム
     caption: 重力波が届く方向と各検出器の感度
     title: 重力波の速報配信
     question: 合体に伴う光が弱まる前に、世界の観測者に知らせるには？
-    detail: 日本の重力波望遠鏡 KAGRA の観測データを国際観測網の速報システムに組み込む作業を進めています。模擬信号を使い、候補の検出から速報の配信までの一連の流れを検証します。
+    detail: LVK の速報システムの開発と運用を取りまとめています。過去の観測データに模擬信号を加え、どれだけ早く正確に観測者に知らせることができるかを検証します。
 - slug: sky-localization
   figure: kagra_skymap_example_2604_13580.png
   en:

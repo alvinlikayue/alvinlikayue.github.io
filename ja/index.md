@@ -14,7 +14,7 @@ description: "東京大学ビッグバン宇宙国際研究センター（RESCEU
   <div>
     <p class="eyebrow">重力波データ解析</p>
     <h1><span class="nowrap">{{ site.author.name_ja }}</span><span class="name-en" lang="en">（{{ site.author.name }}）</span></h1>
-    <p class="lead">東京大学 RESCEU の特任助教として、重力波のデータを解析し、重力レンズ効果の探索や重力波源の位置推定、速報配信に取り組んでいます。</p>
+    <p class="lead">東京大学ビッグバン宇宙国際研究センター（RESCEU）の特任助教です。重力波をリアルタイムで検出し、その発生源の位置を絞り込む手法や、重力レンズ効果を受けた重力波を探す手法を開発しています。</p>
     <div class="hero-actions">
       <a class="button" href="{{ '/ja/about/' | relative_url }}">プロフィール</a>
       <a class="button" href="{{ '/ja/research/' | relative_url }}">研究</a>
@@ -33,7 +33,7 @@ description: "東京大学ビッグバン宇宙国際研究センター（RESCEU
 <div class="section-grid">
   <article class="card">
     <h3>所属</h3>
-    <p>2026年9月から東京大学の特任助教。以前は香港中文大学で研究員を務めました。</p>
+    <p>香港中文大学の研究員、東京大学 RESCEU の客員共同研究員を経て、2026年9月に現職に就きました。</p>
     <a aria-label="所属について詳しく見る" href="{{ '/ja/about/' | relative_url }}">詳しく見る</a>
   </article>
   <article class="card">
@@ -60,7 +60,7 @@ description: "東京大学ビッグバン宇宙国際研究センター（RESCEU
 
 ## 国際共同研究での役割
 
-<p>重力波観測の国際共同研究組織 LIGO–Virgo–KAGRA（LVK）で、重力波の速報配信と重力レンズ効果の探索に取り組む二つのグループの共同議長を務めています。</p>
+<p>重力波観測の国際共同研究組織 LIGO–Virgo–KAGRA（LVK）で、二つのグループの共同代表を務めています。一つは重力波をリアルタイムで検出し、世界の観測者に速報を届けるシステムを開発・運用しています。もう一つは、同じ合体から複数の信号が届く現象など、重力レンズ効果の痕跡を探しています。</p>
 
 {% include leadership.html %}
 

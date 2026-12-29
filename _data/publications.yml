@@ -16,6 +16,7 @@
   ja_title: 複数の重力レンズ像を使って合体の位置を絞り込む
   authors: Alvin K. Y. Li, Otto A. Hannuksela
   arxiv: "2604.16561"
+  record: https://researchmap.jp/alvinli/published_papers/53389656
   topic: targeted-lensing
   section: localization
   en: Combining two lensed signals from the same simulated merger typically reduced the likely sky area by a factor of ten.
@@ -28,6 +29,7 @@
   journal: Monthly Notices of the Royal Astronomical Society 542, 998–1010
   doi: 10.1093/mnras/staf1259
   arxiv: "2311.06416"
+  record: https://researchmap.jp/alvinli/published_papers/52004980
   topic: targeted-lensing
   section: tesla-x
   en: TESLA-X uses simulated lensed signals to predict which waveforms are most likely to reveal a faint image of a known event.
@@ -40,6 +42,7 @@
   journal: The Astrophysical Journal 970, 191
   doi: 10.3847/1538-4357/ad3e83
   arxiv: "2304.08393"
+  record: https://researchmap.jp/alvinli/published_papers/53195170
   topic: targeted-lensing
   section: lvk
   en: The collaboration searched the full third observing run for repeated signals and other effects of gravitational lensing.
@@ -52,6 +55,7 @@
   journal: Physical Review D 107, 123014
   doi: 10.1103/PhysRevD.107.123014
   arxiv: "1904.06020"
+  record: https://researchmap.jp/alvinli/published_papers/52004976
   topic: targeted-lensing
   section: tesla
   en: We introduced TESLA, a way to select a smaller set of template waveforms and search for lensed signals below the usual detection threshold.

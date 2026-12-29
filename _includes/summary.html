@@ -1,9 +1,16 @@
 <div class="research-summary">
   {% for item in page.summary %}
   <div>
-    <span class="summary-label">{{ item[0] }}</span>
-    <strong>{{ item[1] }}</strong>
-    {% if item[2] %}<br><strong>{{ item[2] }}</strong>{% endif %}
+    <span class="summary-label">{{ item.label | default: item[0] }}</span>
+    {% if item.roles %}
+      {% for key in item.roles %}
+        {% assign role = site.data.cv.service | where: 'lvk_role', key | first %}
+        {% unless forloop.first %}<br>{% endunless %}<strong>{{ role[page.lang] | replace: '共同代表', '<span class="nowrap">共同代表</span>' }}</strong>
+      {% endfor %}
+    {% else %}
+      <strong>{{ item[1] }}</strong>
+      {% if item[2] %}<br><strong>{{ item[2] }}</strong>{% endif %}
+    {% endif %}
   </div>
   {% endfor %}
 </div>

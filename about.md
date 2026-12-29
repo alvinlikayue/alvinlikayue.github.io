@@ -8,7 +8,7 @@ alternate_url: /ja/about/
 description: "Alvin Ka Yue Li is a Project Assistant Professor at the University of Tokyo studying gravitational-wave lensing, rapid detection and sky localization."
 summary:
   - ["Current role", "Project Assistant Professor, RESCEU, University of Tokyo"]
-  - ["Collaboration role", "KAGRA co-chair, LVK Low-Latency Alert and Electromagnetic Follow-up Group", "Co-chair, LVK Gravitational-Wave Lensing Working Group"]
+  - { label: "LVK roles", roles: [alerts, lensing] }
   - ["Fellowship", "Croucher Postdoctoral Fellowship, September 2024 – August 2026"]
 ---
 
@@ -21,7 +21,7 @@ One question keeps coming up in my work. Could two signals that reached us at di
 
 Even if a second signal is very faint, we have a head start because we know what the first one looked like. I developed [TESLA]({{ '/interests/targeted-lensing/#tesla' | relative_url }}) and led the work on [TESLA-X]({{ '/interests/targeted-lensing/#tesla-x' | relative_url }}) to search for these weaker signals. I also study how combining signals can [narrow down a source’s position on the sky]({{ '/interests/sky-localization/' | relative_url }}).
 
-I studied physics at The Chinese University of Hong Kong and completed my PhD at Caltech in June 2024. After a research appointment in Hong Kong, I joined RESCEU as a visiting collaborative researcher and [Croucher Postdoctoral Fellow](https://croucher.org.hk/en/fellows-and-scholars/alvin-li) in September 2024. I took up my current position in September 2026.
+I studied physics at The Chinese University of Hong Kong (CUHK) and completed my PhD at Caltech in June 2024. I returned to CUHK for postdoctoral research before joining RESCEU as a [Croucher Postdoctoral Fellow](https://croucher.org.hk/en/fellows-and-scholars/alvin-li) in September 2024. I took up my current position in September 2026.
 {: #from-hong-kong-to-california-and-tokyo}
 
 {% include summary.html %}
@@ -42,7 +42,9 @@ I studied physics at The Chinese University of Hong Kong and completed my PhD at
 
 ## International collaboration
 
-Alongside the lensing searches, I help coordinate [rapid alerts]({{ '/interests/low-latency/' | relative_url }}) within the LIGO–Virgo–KAGRA (LVK) Collaboration. I work with analysis teams to integrate KAGRA data into the alert system so that telescopes around the world can start looking for light from a merger.
+I represent KAGRA as co-chair of the group responsible for [real-time detection and alerts]({{ '/interests/low-latency/' | relative_url }}) in the LIGO–Virgo–KAGRA (LVK) Collaboration. We coordinate the teams that develop and operate the system so astronomers can quickly point their telescopes toward a possible merger.
+
+I also co-chair the LVK group that [searches for and studies lensed gravitational waves]({{ '/interests/targeted-lensing/#lvk' | relative_url }}). We compare signals from different observations to test whether they could be multiple images of the same event.
 
 {% include leadership.html %}
 

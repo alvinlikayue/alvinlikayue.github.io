@@ -5,18 +5,18 @@ nav_key: interests
 permalink: /interests/low-latency/
 lang: en
 alternate_url: /ja/interests/low-latency/
-description: "How a low-latency gravitational-wave alert reaches observers, and how Alvin Ka Yue Li helps integrate KAGRA into the LVK alert system."
+description: "How the LVK Collaboration detects gravitational waves in real time and alerts astronomers, and Alvin Ka Yue Li’s role as KAGRA co-chair."
 summary:
-  - ["Role", "KAGRA co-chair, LVK Low-Latency Alert and Electromagnetic Follow-up Group"]
-  - ["Scope", "Detection pipelines, validation, and alert workflows"]
-  - ["Use case", "Rapid electromagnetic follow-up and multi-messenger astronomy"]
+  - { label: "Role", roles: [alerts] }
+  - ["Responsibilities", "Coordinating the development, testing and operation of the LVK alert system"]
+  - ["Goal", "Help astronomers find light from a merger before it fades"]
 ---
 
 <h1 id="rapid-gravitational-wave-alerts"><span id="low-latency-detection">Rapid gravitational-wave alerts</span></h1>
 
 <p class="lead">The light from a neutron star merger can fade quickly. To catch it, astronomers need to know when the merger happened, where to point their telescopes and what kinds of objects might have collided.</p>
 
-As KAGRA co-chair of the LVK Low-Latency Alert and Electromagnetic Follow-up Group, I coordinate work across the LIGO–Virgo–KAGRA Collaboration to integrate KAGRA data into the rapid-alert system and test how it performs.
+I represent KAGRA as co-chair of the Low-Latency Alert and Electromagnetic Follow-up Group in the LIGO–Virgo–KAGRA (LVK) Collaboration. I help coordinate the teams that develop and operate our real-time detection and alert system. Part of my work is to integrate KAGRA data into the system and test its performance.
 
 {% include summary.html %}
 
@@ -40,11 +40,13 @@ As KAGRA co-chair of the LVK Low-Latency Alert and Electromagnetic Follow-up Gro
   </figure>
 </div>
 
-An alert includes estimates that help observers decide whether to look for light from a merger. For example, **HasNS** estimates the probability that at least one object had a mass consistent with a neutron star. **HasRemnant** concerns matter left outside the final object. **HasMassGap** indicates how likely it is that either object had a mass in the proposed gap between neutron stars and black holes.
+An alert includes estimates that help observers decide whether to look for light from a merger. **HasNS** estimates the probability that at least one object had a mass consistent with a neutron star. **HasRemnant** estimates the probability that matter remained outside the final compact object. **HasMassGap** indicates how likely it is that at least one object had a mass in the proposed gap between neutron stars and black holes.
 
 The [IGWN Public Alerts User Guide](https://rtd.igwn.org/projects/userguide/en/stable/analysis/inference.html) shows how these estimates performed on simulated signals in the O3 Mock Data Challenge.
 
 <h2 id="related-papers"><span id="representative-papers">Related papers</span></h2>
+
+I co-authored studies of [GstLAL’s real-time detection performance](https://arxiv.org/abs/2305.05625) and [whether we can alert astronomers before two neutron stars merge](https://arxiv.org/abs/2008.04288).
 
 <ul class="list-clean">
   <li><a href="https://arxiv.org/abs/2308.04545">Testing alert products for the fourth observing run (O4)</a></li>

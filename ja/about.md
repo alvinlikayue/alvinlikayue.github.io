@@ -8,7 +8,7 @@ alternate_url: /about/
 description: "東京大学大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU）特任助教、李 嘉譽（Alvin Ka Yue Li）のプロフィール。"
 summary:
   - ["現職", "東京大学 RESCEU 特任助教"]
-  - ["国際共同研究", "LVK 低遅延アラート・電磁波追観測グループ 共同議長（KAGRA 代表）", "LVK 重力レンズ研究グループ 共同議長"]
+  - { label: "国際共同研究での役割", roles: [alerts, lensing] }
   - ["フェローシップ", "Croucher Postdoctoral Fellowship（2024年9月〜2026年8月）"]
 ---
 
@@ -42,7 +42,9 @@ summary:
 
 ## 国際共同観測での役割
 
-LIGO–Virgo–KAGRA（LVK）では、重力レンズ効果の探索に加え、[重力波の速報配信]({{ '/ja/interests/low-latency/' | relative_url }})に携わっています。KAGRA の観測データを速報システムに組み込み、世界各地の望遠鏡がすぐに追観測を始められるよう、解析チーム間の調整をしています。
+LIGO–Virgo–KAGRA（LVK）の低遅延アラート・電磁波追観測グループで、KAGRA 側の共同代表を務めています。世界各地の望遠鏡がすぐに追観測を始められるよう、[重力波のリアルタイム検出・速報配信システム]({{ '/ja/interests/low-latency/' | relative_url }})の開発と運用を取りまとめています。
+
+また、LVK の重力レンズ研究グループの共同代表として、[重力レンズ効果を受けた重力波の探索と解析]({{ '/ja/interests/targeted-lensing/#lvk' | relative_url }})を進めています。異なる時刻に観測された信号を比較し、同じ天体の合体から生じた複数の像である可能性を調べています。
 
 {% include leadership.html %}
 

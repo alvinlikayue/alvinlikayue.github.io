@@ -9,7 +9,7 @@ description: "How TESLA and TESLA-X search for faint lensed gravitational waves 
 summary:
   - ["Core methods", "TESLA, TESLA-X, repeated-signal localization"]
   - ["Focus", "Subthreshold lensed signals and lensing-aware sky localization"]
-  - ["Output", "Search frameworks, localization studies, and observing-run analyses"]
+  - { label: "Role", roles: [lensing] }
 ---
 
 # Gravitational-wave lensing
@@ -59,7 +59,7 @@ Each arriving signal is an “image” of the same merger. These images share fe
 
 <h2 id="lvk"><span id="lvk-observing-run-papers">Work with LIGO–Virgo–KAGRA</span></h2>
 
-As co-chair of the LVK Gravitational-Wave Lensing Working Group, I help coordinate the search for lensing. We test how frequently signals from two unrelated mergers can resemble one another by chance, a key step in assessing a possible match.
+As co-chair of the LVK Gravitational-Wave Lensing Working Group, I help coordinate international searches for lensed gravitational waves. When we find two similar signals, we compare their waveforms and sky positions and estimate how often unrelated mergers would produce such a close match by chance.
 
 <ol class="research-list">
   <li class="research-item">
