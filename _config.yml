@@ -5,6 +5,7 @@ url: "https://alvinlikayue.github.io"
 
 author:
   name: "Alvin Ka Yue Li"
+  name_ja: "李 嘉譽"
   email: "alvinli@g.ecc.u-tokyo.ac.jp"
 
 plugins:
@@ -12,16 +13,13 @@ plugins:
   - jekyll-sitemap
 
 navigation:
-  - title: "Home"
-    key: "home"
-    url: "/"
   - title: "About"
     key: "about"
     url: "/about/"
-  - title: "Interests"
+  - title: "Research"
     key: "interests"
     url: "/interests/"
-  - title: "Research"
+  - title: "Publications"
     key: "research"
     url: "/research/"
   - title: "Teaching"
@@ -38,16 +36,13 @@ navigation:
     url: "/contact/"
 
 navigation_ja:
-  - title: "ホーム"
-    key: "home"
-    url: "/ja/"
   - title: "プロフィール"
     key: "about"
     url: "/ja/about/"
-  - title: "研究関心"
+  - title: "研究テーマ"
     key: "interests"
     url: "/ja/interests/"
-  - title: "研究"
+  - title: "論文"
     key: "research"
     url: "/ja/research/"
   - title: "教育"
@@ -56,7 +51,7 @@ navigation_ja:
   - title: "ブログ"
     key: "blog"
     url: "/ja/blog/"
-  - title: "履歴書"
+  - title: "経歴"
     key: "cv"
     url: "/ja/cv/"
   - title: "連絡先"

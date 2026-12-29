@@ -1,0 +1,15 @@
+<figure class="area-chart">
+  <figcaption>
+    <strong>{% if page.lang == 'ja' %}90%信用領域の面積の中央値（平方度）{% else %}Median area of the 90% credible region (square degrees){% endif %}</strong>
+  </figcaption>
+  <dl>
+    {% for row in site.data.localization.medians %}
+    <div>
+      <dt>{% if row.range == 0 %}{% if page.lang == 'ja' %}KAGRA なし{% else %}No KAGRA{% endif %}{% else %}{{ row.range }} Mpc{% endif %}</dt>
+      <dd aria-hidden="true"><span style="width: {{ row.area | times: 100.0 | divided_by: 150 | round: 2 }}%"></span></dd>
+      <dd>{{ row.area }}</dd>
+    </div>
+    {% endfor %}
+  </dl>
+  <p class="caption">{% if page.lang == 'ja' %}KAGRA の感度を中性子星連星の観測可能距離（Mpc）で表しています。出典は{% else %}KAGRA sensitivity is expressed as binary neutron star range in megaparsecs (Mpc). Data from {% endif %}<a lang="en" href="https://doi.org/10.1103/h9s9-751x">Li et al., Physical Review D 114, 123024 (2026)</a>{% if page.lang == 'ja' %}です。{% else %}.{% endif %}</p>
+</figure>

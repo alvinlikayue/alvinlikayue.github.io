@@ -1,99 +1,43 @@
 ---
 layout: default
-title: Low-Latency Detection
+title: Rapid gravitational-wave alerts
 nav_key: interests
 permalink: /interests/low-latency/
 lang: en
 alternate_url: /ja/interests/low-latency/
-description: "Low-latency gravitational-wave detection and alerts by Alvin Ka Yue Li."
+description: "How a low-latency gravitational-wave alert reaches observers, and how Alvin Ka Yue Li helps integrate KAGRA into the LVK alert system."
 ---
 
-# Low-Latency Detection
+# Rapid gravitational-wave alerts
 
-<p class="lead">I work on real-time gravitational-wave detection, alert generation, and follow-up readiness, with an emphasis on operational reliability inside the LVK collaboration.</p>
+<p class="lead">The light from a neutron star merger can fade quickly. To catch it, astronomers need to know when the merger happened, where to point their telescopes and what kinds of objects might have collided.</p>
 
-<div class="research-summary">
-  <div>
-    <span class="summary-label">Role</span>
-    <strong>KAGRA co-chair, LVK Low-Latency Alert and Electromagnetic Follow-up Group</strong>
-  </div>
-  <div>
-    <span class="summary-label">Scope</span>
-    <strong>Detection pipelines, validation, and alert workflows</strong>
-  </div>
-  <div>
-    <span class="summary-label">Use case</span>
-    <strong>Rapid electromagnetic follow-up and multi-messenger astronomy</strong>
-  </div>
+As KAGRA co-chair of the LVK Low-Latency Alert and Electromagnetic Follow-up Group, I coordinate work across the LIGO–Virgo–KAGRA Collaboration to integrate KAGRA data into the rapid-alert system and test how it performs.
+
+## From detector data to an alert
+
+<ol class="steps">
+  <li><h3>Find a candidate</h3><p>We compare incoming data with the waveforms expected from merging binaries. We then estimate how often detector noise alone would produce a candidate at least this convincing.</p></li>
+  <li><h3>Estimate its direction and source</h3><p>Differences in arrival time and amplitude help us map likely positions on the sky. We also estimate whether the binary contained a neutron star.</p></li>
+  <li><h3>Notify observers</h3><p>Observing teams compare the sky map with their field of view and local observing conditions to choose which regions to cover first.</p></li>
+</ol>
+
+## Testing the speed and reliability of alerts
+
+We replay past detector data at its original speed and add simulated mergers with known times and positions. This lets us see where delays arise and compare what the alert says with what we put into the data.
+
+An alert includes estimates that help observers decide whether to look for light from a merger. For example, **HasNS** estimates the probability that at least one object had a mass consistent with a neutron star. **HasRemnant** concerns matter left outside the final object. **HasMassGap** indicates how likely it is that either object had a mass in the proposed gap between neutron stars and black holes.
+
+The [IGWN Public Alerts User Guide](https://rtd.igwn.org/projects/userguide/en/stable/analysis/inference.html) shows how these estimates performed on simulated signals in the O3 Mock Data Challenge.
+
+## Related papers
+
+- [Testing alert products for the fourth observing run (O4)](https://arxiv.org/abs/2308.04545)
+- [Low-latency alerts during the second observing run (O2)](https://arxiv.org/abs/1901.03310)
+- [How KAGRA’s sensitivity affects sky localization](https://doi.org/10.1103/h9s9-751x)
+
+<div class="link-row">
+  <a href="{{ '/interests/sky-localization/' | relative_url }}">Compare sky maps →</a>
+  <a href="{{ '/research/' | relative_url }}">Selected publications →</a>
+  <a href="{{ '/contact/' | relative_url }}">Contact →</a>
 </div>
-
-I focus on the parts of the pipeline that have to work under time pressure: trigger reliability, handoff between analysis stages, and the coordination needed to make alerts useful to observers. This is the operational side of gravitational-wave astronomy, and it is what makes sky localization and follow-up scientifically actionable.
-
-The broader low-latency problem is not only speed. Alerts have to be reliable enough to trust, informative enough to use, and reproducible enough to interpret later. In practice that means end-to-end testing, validation against injections or replayed data, and careful accounting of what information is available at each stage of the pipeline.
-
-## What I Focus On
-
-<div class="research-list">
-  <section class="research-item">
-    <span class="research-number">01</span>
-    <div>
-      <h3>End-to-end alert products</h3>
-      <p>Low-latency analysis is only useful if the end product can guide follow-up. I care about the chain from data ingestion to triggers, annotations, localization products, and public alerts.</p>
-    </div>
-  </section>
-
-  <section class="research-item">
-    <span class="research-number">02</span>
-    <div>
-      <h3>Operational validation</h3>
-      <p>Performance studies need realistic replays and injections. The relevant question is how the system behaves in observing-run conditions, not just whether a pipeline works on paper.</p>
-    </div>
-  </section>
-
-  <section class="research-item">
-    <span class="research-number">03</span>
-    <div>
-      <h3>Follow-up readiness</h3>
-      <p>Alerts matter because they support electromagnetic and neutrino follow-up. That means the localization and source-summary products have to be available quickly and in a form that other observers can use.</p>
-    </div>
-  </section>
-</div>
-
-## Representative Papers
-
-<ul class="list-clean">
-  <li><strong><a href="https://arxiv.org/abs/2308.04545">Low-latency gravitational wave alert products and their performance at the time of the fourth LIGO-Virgo-KAGRA observing run</a></strong><br><span class="meta">Overview of alert products, end-to-end performance, and early-warning capability in O4.</span></li>
-  <li><strong><a href="https://arxiv.org/abs/1901.03310">Low-Latency Gravitational Wave Alerts for Multi-Messenger Astronomy During the Second Advanced LIGO and Virgo Observing Run</a></strong><br><span class="meta">Describes the original low-latency alert framework for multi-messenger astronomy.</span></li>
-  <li><strong><a href="https://arxiv.org/abs/2604.13580">Investigating the effect of sensitivity of KAGRA on sky localization of gravitational-wave sources from compact binary coalescences</a></strong><br><span class="meta">Shows how detector sensitivity and baselines affect alert usefulness through localization quality.</span></li>
-</ul>
-
-<div class="split-feature">
-  <div>
-    <p>Low-latency work is not just about making a pipeline fast. The alert has to be trustworthy, the latency has to be measured honestly, and the output has to be useful to observers who are making decisions in real time. That means paying attention to ingestion, candidate generation, annotations, and public alert products.</p>
-    <p>The relevant question is whether the pipeline behaves well in observing-run conditions. Replayed data and injection campaigns matter because they expose the failure modes that only show up under operational load.</p>
-  </div>
-  <div class="slideshow" data-slideshow data-interval="4800">
-    <figure class="slideshow-slide">
-      <img src="https://emfollow.docs.ligo.org/em-properties/em-bright/_images/hasNS.png" alt="ROC curve for HasNS">
-      <figcaption class="caption">ROC curve for HasNS from the EM-Bright performance study tied to <a href="https://arxiv.org/abs/2308.04545">arXiv:2308.04545</a>.</figcaption>
-    </figure>
-    <figure class="slideshow-slide">
-      <img src="https://emfollow.docs.ligo.org/em-properties/em-bright/_images/hasRemnant.png" alt="ROC curve for HasRemnant">
-      <figcaption class="caption">ROC curve for HasRemnant from the same performance study.</figcaption>
-    </figure>
-    <figure class="slideshow-slide">
-      <img src="https://emfollow.docs.ligo.org/em-properties/em-bright/_images/hasMassGap.png" alt="ROC curve for HasMassGap">
-      <figcaption class="caption">ROC curve for HasMassGap from the same performance study.</figcaption>
-    </figure>
-  </div>
-</div>
-
-<p>These plots are the right kind of figure for this topic: they show how well the alert products discriminate relevant source classes, which is exactly what matters when an observing team is deciding whether and how to follow up a trigger.</p>
-
-## Related Work
-
-<ul class="list-clean">
-  <li><strong><a href="{{ '/research/' | relative_url }}">Research summary</a></strong><br><span class="meta">Technical context and selected publications.</span></li>
-  <li><strong><a href="{{ '/interests/sky-localization/' | relative_url }}">Sky localization</a></strong><br><span class="meta">Directly linked to alert quality and follow-up.</span></li>
-  <li><strong><a href="{{ '/contact/' | relative_url }}">Contact</a></strong><br><span class="meta">Research map and profile links.</span></li>
-</ul>

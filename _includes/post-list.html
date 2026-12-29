@@ -1,0 +1,16 @@
+{% assign posts = site.posts | where: 'lang', page.lang %}
+{% if posts.size > 0 %}
+<div class="post-list">
+  {% for post in posts %}
+  <article>
+    <time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{% if page.lang == 'ja' %}{{ post.date | date: "%Y年%-m月%-d日" }}{% else %}{{ post.date | date: "%B %-d, %Y" }}{% endif %}</time>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    {% if post.description and post.description != empty %}<p>{{ post.description | escape }}</p>{% endif %}
+  </article>
+  {% endfor %}
+</div>
+{% elsif page.lang == 'ja' %}
+<p>日本語の記事はまだありません。<a href="{{ '/ja/interests/' | relative_url }}">研究テーマ</a>や<a href="{{ '/ja/teaching/#resources' | relative_url }}">公開教材</a>もご覧ください。</p>
+{% else %}
+<p>There are no posts in English yet. Explore my <a href="{{ '/interests/' | relative_url }}">research</a> or browse my <a href="{{ '/teaching/#resources' | relative_url }}">open teaching materials</a>.</p>
+{% endif %}

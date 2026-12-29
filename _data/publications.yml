@@ -1,0 +1,58 @@
+- id: kagra
+  year: 2026
+  title: Investigating the effect of sensitivity of KAGRA on sky localization of gravitational-wave sources from compact binary coalescences
+  ja_title: KAGRA の感度と重力波源の位置推定
+  authors: Alvin K. Y. Li, Peony K. K. Lai, Elwin K. Y. Li, Otto A. Hannuksela
+  journal: Physical Review D 114, 123024
+  doi: 10.1103/h9s9-751x
+  arxiv: "2604.13580v1"
+  record: https://researchmap.jp/alvinli/published_papers/53389551
+  topic: sky-localization
+  en: In simulations of neutron star mergers, adding KAGRA at a range of 30 Mpc reduced the median 90% credible area from 143.6 to 74.9 square degrees.
+  ja: 中性子星連星の合体を想定したシミュレーションで、観測可能距離が30 Mpc の KAGRA を米欧の観測網に加えると、重力波源の推定領域（90%信用領域）の面積の中央値は143.6平方度から74.9平方度に縮まりました。
+- id: repeated
+  year: 2026
+  title: A First Investigation of Repeated-Signal Localization of Strongly Lensed Gravitational Waves for Multimessenger Astronomy
+  ja_title: 複数の重力レンズ像を使って合体の位置を絞り込む
+  authors: Alvin K. Y. Li, Otto A. Hannuksela
+  arxiv: "2604.16561"
+  topic: targeted-lensing
+  section: localization
+  en: Combining two lensed signals from the same simulated merger typically reduced the likely sky area by a factor of ten.
+  ja: シミュレーションでは、同じ合体から届く二つの重力レンズ像を組み合わせると、観測すべき空の範囲が典型的には約10分の1になりました。
+- id: tesla-x
+  year: 2025
+  title: "TESLA-X: an effective method to search for subthreshold lensed gravitational waves with a targeted population model"
+  ja_title: TESLA-X で微弱な重力波を探す
+  authors: Alvin K. Y. Li, Juno C. L. Chan, Heather Fong, Aidan H. Y. Chong, Alan J. Weinstein, Jose M. Ezquiaga
+  journal: Monthly Notices of the Royal Astronomical Society 542, 998–1010
+  doi: 10.1093/mnras/staf1259
+  arxiv: "2311.06416"
+  topic: targeted-lensing
+  section: tesla-x
+  en: TESLA-X uses simulated lensed signals to predict which waveforms are most likely to reveal a faint image of a known event.
+  ja: 既知の重力波と同じ天体から届く弱い信号を探すため、模擬信号から予想される波形の分布を求め、探索に取り入れました。
+- id: o3
+  year: 2024
+  title: Search for Gravitational-lensing Signatures in the Full Third Observing Run of the LIGO–Virgo Network
+  ja_title: LIGO・Virgo の第3次観測期間のデータを用いた重力レンズ効果の探索
+  authors: LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration
+  journal: The Astrophysical Journal 970, 191
+  doi: 10.3847/1538-4357/ad3e83
+  arxiv: "2304.08393"
+  topic: targeted-lensing
+  section: lvk
+  en: The collaboration searched the full third observing run for repeated signals and other effects of gravitational lensing.
+  ja: 第3次観測期間（O3）に LIGO と Virgo が捉えた重力波を対象に、同じ波形の繰り返しなど、重力レンズ効果の兆候を探しました。
+- id: tesla
+  year: 2023
+  title: Targeted subthreshold search for strongly lensed gravitational-wave events
+  ja_title: 検出済みの重力波を手がかりに別の像を探す手法 TESLA
+  authors: Alvin K. Y. Li, Rico K. L. Lo, Surabhi Sachdev, Juno C. L. Chan, E. T. Lin, Tjonnie G. F. Li, Alan J. Weinstein
+  journal: Physical Review D 107, 123014
+  doi: 10.1103/PhysRevD.107.123014
+  arxiv: "1904.06020"
+  topic: targeted-lensing
+  section: tesla
+  en: We introduced TESLA, a way to select a smaller set of template waveforms and search for lensed signals below the usual detection threshold.
+  ja: すでに検出した重力波を手がかりに、照合する波形を絞り込み、通常の検出基準に届かない信号を探す手法 TESLA を提案しました。

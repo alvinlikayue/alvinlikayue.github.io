@@ -1,99 +1,43 @@
 ---
 layout: default
-title: 低レイテンシ検出
+title: 重力波の速報配信
 nav_key: interests
 permalink: /ja/interests/low-latency/
 lang: ja
 alternate_url: /interests/low-latency/
-description: "Alvin Ka Yue Li による低レイテンシ重力波検出とアラート研究。"
+description: "重力波を検出してから世界の観測者に速報が届くまでの流れと、KAGRA の観測データを速報システムに組み込む取り組みを紹介します。"
 ---
 
-# 低レイテンシ検出
+# 重力波の速報配信
 
-<p class="lead">LVK 共同研究の中での運用信頼性を重視しながら、リアルタイム重力波検出、アラート生成、追観測準備に取り組んでいます。</p>
+<p class="lead">中性子星の合体で生じる光は、時間とともに急速に暗くなることがあります。望遠鏡がその光を捉えるには、重力波を検出した直後に、いつ、どの方向で、どんな天体が合体したのかを知る必要があります。</p>
 
-<div class="research-summary">
-  <div>
-    <span class="summary-label">役割</span>
-    <strong>LVK Low-Latency Alert and Electromagnetic Follow-up Group KAGRA 共同議長</strong>
-  </div>
-  <div>
-    <span class="summary-label">範囲</span>
-    <strong>検出パイプライン、検証、アラートワークフロー</strong>
-  </div>
-  <div>
-    <span class="summary-label">用途</span>
-    <strong>迅速な電磁波追観測とマルチメッセンジャー天文学</strong>
-  </div>
+私は LIGO–Virgo–KAGRA（LVK）の低遅延アラート・電磁波追観測グループで、KAGRA を代表して共同議長を務めています。日本の KAGRA のデータを国際観測網の速報システムに組み込むため、解析や検証を担当するチームの調整にあたっています。
+
+## 観測データが速報になるまで
+
+<ol class="steps">
+  <li><h3>重力波の候補を見つける</h3><p>各地の検出器から届くデータと、連星合体で予想される波形を照合します。雑音だけでも同じような候補がどの程度現れるかを調べ、信号の信頼度を評価します。</p></li>
+  <li><h3>方向と天体の種類を推定する</h3><p>検出器ごとの到着時刻や振幅の違いから、重力波源がありそうな領域を天球図に示します。連星に中性子星が含まれる可能性も推定します。</p></li>
+  <li><h3>世界の観測者に知らせる</h3><p>速報を受け取った観測チームは、天球図と望遠鏡の視野や観測条件を照らし合わせ、どの領域を優先して観測するかを決めます。</p></li>
+</ol>
+
+## 速報の速さと信頼性を確かめる
+
+過去の観測データを実際の観測と同じ速さで再生し、合体時刻や天体の位置が分かっている模擬信号を加えます。これにより、どの段階で時間がかかったのか、速報の内容が設定した天体の性質と合っているかを検証できます。
+
+速報には、合体に伴う光を探す際に役立つ情報も含まれています。たとえば、**HasNS** は連星の少なくとも一方が中性子星と考えられる質量を持つ確率、**HasRemnant** は合体後の天体の周囲に物質が残る確率を示します。**HasMassGap** は、少なくとも一方の質量が、中性子星とブラックホールの間にあるとされる「質量ギャップ」に入る確率です。
+
+[重力波速報の利用ガイド（英語）](https://rtd.igwn.org/projects/userguide/en/stable/analysis/inference.html)には、第3次観測期間のデータを使った模擬試験（O3 Mock Data Challenge）で、この三つの指標の性能を調べた結果が掲載されています。
+
+## 関連論文
+
+- [第4次観測期間（O4）に向けた速報システムの性能評価](https://arxiv.org/abs/2308.04545)
+- [第2次観測期間（O2）における重力波速報と追観測](https://arxiv.org/abs/1901.03310)
+- [KAGRA の感度と重力波源の位置推定](https://doi.org/10.1103/h9s9-751x)
+
+<div class="link-row">
+  <a href="{{ '/ja/interests/sky-localization/' | relative_url }}">天球図を比べる →</a>
+  <a href="{{ '/ja/research/' | relative_url }}">主な論文 →</a>
+  <a href="{{ '/ja/contact/' | relative_url }}">連絡先 →</a>
 </div>
-
-私は、時間的制約の中で確実に動作しなければならないパイプラインの部分に注目しています。トリガーの信頼性、解析段階間の受け渡し、観測者にとって有用なアラートを作るための調整です。これは重力波天文学の運用面であり、天空位置推定と追観測を科学的に実行可能にする要素です。
-
-低レイテンシ問題は単に速さだけではありません。アラートは信頼でき、使える情報を含み、後から再現して解釈できる必要があります。そのためには、エンドツーエンド試験、注入信号や再生データによる検証、パイプラインの各段階で利用可能な情報の丁寧な整理が必要です。
-
-## 重点
-
-<div class="research-list">
-  <section class="research-item">
-    <span class="research-number">01</span>
-    <div>
-      <h3>エンドツーエンドのアラートプロダクト</h3>
-      <p>低レイテンシ解析は、最終的なプロダクトが追観測を導ける場合に初めて有用です。データ取り込みからトリガー、注釈、天空位置推定プロダクト、公開アラートまでの連鎖を重視しています。</p>
-    </div>
-  </section>
-
-  <section class="research-item">
-    <span class="research-number">02</span>
-    <div>
-      <h3>運用条件での検証</h3>
-      <p>性能評価には、現実的なデータ再生と注入信号が必要です。重要なのは、論文上で動くかではなく、観測ランの条件でシステムがどう振る舞うかです。</p>
-    </div>
-  </section>
-
-  <section class="research-item">
-    <span class="research-number">03</span>
-    <div>
-      <h3>追観測への準備</h3>
-      <p>アラートは電磁波・ニュートリノ追観測を支えるためにあります。そのため、天空位置推定とソース概要は迅速に、かつ他の観測者が使える形式で提供されなければなりません。</p>
-    </div>
-  </section>
-</div>
-
-## 代表的な論文
-
-<ul class="list-clean">
-  <li><strong><a href="https://arxiv.org/abs/2308.04545">Low-latency gravitational wave alert products and their performance at the time of the fourth LIGO-Virgo-KAGRA observing run</a></strong><br><span class="meta">O4 におけるアラートプロダクト、エンドツーエンド性能、早期警報能力の概要。</span></li>
-  <li><strong><a href="https://arxiv.org/abs/1901.03310">Low-Latency Gravitational Wave Alerts for Multi-Messenger Astronomy During the Second Advanced LIGO and Virgo Observing Run</a></strong><br><span class="meta">マルチメッセンジャー天文学のための初期の低レイテンシアラート枠組み。</span></li>
-  <li><strong><a href="https://arxiv.org/abs/2604.13580">Investigating the effect of sensitivity of KAGRA on sky localization of gravitational-wave sources from compact binary coalescences</a></strong><br><span class="meta">検出器感度と基線が、位置推定を通じてアラートの有用性にどう影響するかを示す研究。</span></li>
-</ul>
-
-<div class="split-feature">
-  <div>
-    <p>低レイテンシ研究は、パイプラインを速くするだけではありません。アラートは信頼でき、レイテンシは正直に測定され、出力はリアルタイムで意思決定する観測者にとって有用である必要があります。</p>
-    <p>重要なのは、観測ランの条件でパイプラインがよく振る舞うかどうかです。再生データと注入キャンペーンは、運用負荷の下で初めて現れる故障モードを明らかにします。</p>
-  </div>
-  <div class="slideshow" data-slideshow data-interval="4800">
-    <figure class="slideshow-slide">
-      <img src="https://emfollow.docs.ligo.org/em-properties/em-bright/_images/hasNS.png" alt="HasNS の ROC 曲線">
-      <figcaption class="caption"><a href="https://arxiv.org/abs/2308.04545">arXiv:2308.04545</a> に関連する EM-Bright 性能研究の HasNS ROC 曲線。</figcaption>
-    </figure>
-    <figure class="slideshow-slide">
-      <img src="https://emfollow.docs.ligo.org/em-properties/em-bright/_images/hasRemnant.png" alt="HasRemnant の ROC 曲線">
-      <figcaption class="caption">同じ性能研究における HasRemnant の ROC 曲線。</figcaption>
-    </figure>
-    <figure class="slideshow-slide">
-      <img src="https://emfollow.docs.ligo.org/em-properties/em-bright/_images/hasMassGap.png" alt="HasMassGap の ROC 曲線">
-      <figcaption class="caption">同じ性能研究における HasMassGap の ROC 曲線。</figcaption>
-    </figure>
-  </div>
-</div>
-
-<p>これらの図はこのテーマに適しています。アラートプロダクトが関連するソース種別をどれだけ識別できるかを示しており、観測チームがトリガーを追うべきか、どう追うべきかを判断する際に重要な情報だからです。</p>
-
-## 関連ページ
-
-<ul class="list-clean">
-  <li><strong><a href="{{ '/ja/research/' | relative_url }}">研究概要</a></strong><br><span class="meta">技術的背景と代表的な出版物。</span></li>
-  <li><strong><a href="{{ '/ja/interests/sky-localization/' | relative_url }}">天空位置推定</a></strong><br><span class="meta">アラート品質と追観測に直接関係します。</span></li>
-  <li><strong><a href="{{ '/ja/contact/' | relative_url }}">連絡先</a></strong><br><span class="meta">researchmap とプロフィールリンク。</span></li>
-</ul>

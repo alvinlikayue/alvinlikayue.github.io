@@ -1,0 +1,11 @@
+# Across events. Physical Review D 114, 123024 (2026), doi:10.1103/h9s9-751x.
+medians:
+  - { range: 0, area: 143.6 }
+  - { range: 10, area: 132.2 }
+  - { range: 20, area: 103.5 }
+  - { range: 30, area: 74.9 }
+# One simulated event from the earlier analysis, arXiv:2604.13580v1, Fig. 7 (a, g, m).
+maps:
+  - { range: 0, area: "6,142", file: kagra_skyloc_skymap_1.png }
+  - { range: 30, area: "74", file: kagra_skyloc_skymap_7.png }
+  - { range: 250, area: "33", file: kagra_skyloc_skymap_13.png }

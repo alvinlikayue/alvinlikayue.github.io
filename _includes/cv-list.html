@@ -1,0 +1,8 @@
+<dl class="cv-list">
+  {% for item in site.data.cv[include.section] %}
+  <div>
+    <dt>{{ item.dates[page.lang] }}</dt>
+    <dd>{% if item.title %}<strong lang="en">{{ item.title }}</strong><br>{% endif %}{{ item[page.lang] }}</dd>
+  </div>
+  {% endfor %}
+</dl>

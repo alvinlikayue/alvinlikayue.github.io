@@ -1,0 +1,7 @@
+{% assign links = site.navigation %}
+{% if page.lang == 'ja' %}{% assign links = site.navigation_ja %}{% endif %}
+<nav class="site-nav" id="site-nav" aria-label="{% if page.lang == 'ja' %}メインメニュー{% else %}Main navigation{% endif %}">
+  {% for item in links %}
+    <a href="{{ item.url | relative_url }}"{% if page.nav_key == item.key %} aria-current="{% if page.url == item.url %}page{% else %}true{% endif %}"{% endif %}>{{ item.title }}</a>
+  {% endfor %}
+</nav>

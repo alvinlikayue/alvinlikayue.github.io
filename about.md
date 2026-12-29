@@ -5,94 +5,37 @@ nav_key: about
 permalink: /about/
 lang: en
 alternate_url: /ja/about/
-description: "About Alvin Ka Yue Li."
+description: "Alvin Ka Yue Li is a Project Assistant Professor at the University of Tokyo studying gravitational-wave lensing, rapid detection and sky localization."
 ---
 
-# About
+# About me
 
-<p class="lead">I am a Project Assistant Professor at the Research Center for the Early Universe (RESCEU), Graduate School of Science, University of Tokyo. I develop methods for finding and interpreting gravitational waves, with a focus on gravitational-wave lensing, low-latency detection, and sky localization.</p>
+<p class="lead">I’m Alvin Ka Yue Li (<span lang="ja">李 嘉譽</span>), a Project Assistant Professor at the <a href="https://www.resceu.s.u-tokyo.ac.jp/">Research Center for the Early Universe (RESCEU)</a>, Graduate School of Science, The University of Tokyo. I work on gravitational-wave data analysis.</p>
 
-My work connects search-method development with the practical demands of observing. I pioneered the TESLA framework and led the development of TESLA-X to search for faint, lensed counterparts of known gravitational-wave events. I also study how information shared between events can improve detection and localization, and help coordinate the real-time detection and alert infrastructure used for multi-messenger follow-up.
+## One merger, several signals
 
-I completed my PhD at Caltech in June 2024 and joined RESCEU as a visiting collaborative researcher and Croucher Postdoctoral Fellow in September 2024. I began my current appointment in September 2026. Alongside research, I teach and mentor students in physics and gravitational-wave data analysis.
+One question keeps coming up in my work. Could two signals that reached us at different times have come from the same merger? The gravity of a galaxy along the way can bend the waves onto different paths, giving us more than one chance to observe the event.
 
-<div class="research-summary">
-  <div>
-    <span class="summary-label">Current role</span>
-    <strong>Project Assistant Professor, RESCEU, University of Tokyo</strong>
-  </div>
-  <div>
-    <span class="summary-label">Collaboration role</span>
-    <strong>KAGRA co-chair, LVK Low-Latency Alert and Electromagnetic Follow-up Group</strong><br>
-    <strong>Co-chair, LVK Gravitational-Wave Lensing Working Group</strong>
-  </div>
-  <div>
-    <span class="summary-label">Fellowship</span>
-    <strong>Croucher Postdoctoral Fellowship, September 2024 - August 2026</strong>
-  </div>
-</div>
+Even if a second signal is very faint, we have a head start because we know what the first one looked like. I developed [TESLA]({{ '/interests/targeted-lensing/#tesla' | relative_url }}) and led the work on [TESLA-X]({{ '/interests/targeted-lensing/#tesla-x' | relative_url }}) to search for these weaker signals. I also study how combining signals can [narrow down a source’s position on the sky]({{ '/interests/sky-localization/' | relative_url }}).
 
-## Appointments
+## International collaboration
 
-<div class="timeline">
-  <div class="timeline-item">
-    <strong>Project Assistant Professor, Research Center for the Early Universe, University of Tokyo</strong>
-    <span class="meta">September 2026 - present</span>
-  </div>
-  <div class="timeline-item">
-    <strong>Visiting Collaborative Researcher, Research Center for the Early Universe, University of Tokyo</strong>
-    <span class="meta">September 2024 - August 2026</span>
-  </div>
-  <div class="timeline-item">
-    <strong>Researcher, The Chinese University of Hong Kong</strong>
-    <span class="meta">June 2024 - August 2024</span>
-  </div>
-</div>
+Alongside the lensing searches, I help coordinate [rapid alerts]({{ '/interests/low-latency/' | relative_url }}) within the LIGO–Virgo–KAGRA (LVK) Collaboration. I work with analysis teams to integrate KAGRA data into the alert system so that telescopes around the world can start looking for light from a merger.
 
-## Fellowship
+{% include leadership.html %}
 
-<div class="timeline">
-  <div class="timeline-item">
-    <strong>Croucher Postdoctoral Fellowship</strong>
-    <span class="meta">Croucher Foundation, September 2024 - August 2026</span>
-    <ul class="list-clean">
-      <li><strong>Purpose</strong><br><span class="meta">Full-cost postdoctoral award supporting full-time research in natural sciences, medicine, or technology outside Hong Kong.</span></li>
-      <li><strong>Annual maintenance allowance</strong><br><span class="meta">USD48,240 per annum.</span></li>
-      <li><strong>Additional support</strong><br><span class="meta">Airfares, a one-off arrival allowance, and other allowances.</span></li>
-      <li><strong>Croucher profile</strong><br><a href="https://croucher.org.hk/en/fellows-and-scholars/alvin-li">croucher.org.hk/en/fellows-and-scholars/alvin-li</a></li>
-    </ul>
-  </div>
-</div>
+## From Hong Kong to California and Tokyo
 
-## Research Interests
+I studied physics at The Chinese University of Hong Kong and completed my PhD at Caltech in June 2024. After a research appointment in Hong Kong, I joined RESCEU as a visiting collaborative researcher and [Croucher Postdoctoral Fellow](https://croucher.org.hk/en/fellows-and-scholars/alvin-li) in September 2024. I took up my current position in September 2026.
 
-<ul class="list-clean">
-  <li><strong>Low-latency detection</strong><br><span class="meta">Real-time pipelines, alert generation, and operational workflows.</span></li>
-  <li><strong>Gravitational-wave lensing</strong><br><span class="meta">Targeted searches, subthreshold signals, and repeated-image localization.</span></li>
-  <li><strong>Sky localization</strong><br><span class="meta">Detector geometry, sensitivity studies, and follow-up support.</span></li>
-</ul>
+I first joined the LIGO Summer Undergraduate Research Fellowship as a student. I later returned as a mentor and lecturer. Giving students the chance to find signals in real detector data is still an important part of my teaching.
 
 ## Languages
 
-<ul class="list-clean">
-  <li><strong>English and Cantonese</strong><br><span class="meta">Native proficiency</span></li>
-  <li><strong>Mandarin</strong><br><span class="meta">Fluent</span></li>
-  <li><strong>Japanese</strong><br><span class="meta">Fluent; JLPT N2 passed in July 2025</span></li>
-</ul>
+I speak English and Cantonese at native level and am fluent in Mandarin and Japanese. I passed the Japanese Language Proficiency Test (JLPT) N2 in July 2025.
 
-## Academic Background
-
-<div class="timeline">
-  <div class="timeline-item">
-    <strong>PhD in Physics, California Institute of Technology</strong>
-    <span class="meta">September 2019 - June 2024</span>
-  </div>
-  <div class="timeline-item">
-    <strong>MS in Physics, California Institute of Technology</strong>
-    <span class="meta">September 2019 - June 2023</span>
-  </div>
-  <div class="timeline-item">
-    <strong>BSc in Physics, The Chinese University of Hong Kong</strong>
-    <span class="meta">September 2015 - August 2019</span>
-  </div>
+<div class="link-row">
+  <a href="{{ '/cv/' | relative_url }}">CV and awards →</a>
+  <a href="{{ '/teaching/' | relative_url }}">Teaching and mentoring →</a>
+  <a href="{{ '/contact/' | relative_url }}">Contact →</a>
 </div>

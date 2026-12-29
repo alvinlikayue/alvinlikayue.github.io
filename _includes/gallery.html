@@ -1,0 +1,12 @@
+{% assign gallery = site.data.galleries[include.name] %}
+<div class="slideshow" data-slideshow data-label="{{ gallery[page.lang] | escape }}">
+  {% for slide in gallery.slides %}
+  {% assign image_path = '/assets/images/' | append: slide.file | relative_url %}
+  <figure class="slideshow-slide">
+    <a href="{{ image_path }}" aria-label="{% if page.lang == 'ja' %}図を拡大{% else %}View full size{% endif %} · {{ slide[page.lang] | escape }}">
+      <img loading="lazy" decoding="async" src="{{ image_path }}" alt="{{ slide[page.lang] | escape }}">
+    </a>
+    <figcaption class="caption">{{ slide[page.lang] | escape }}</figcaption>
+  </figure>
+  {% endfor %}
+</div>

@@ -1,0 +1,27 @@
+- slug: targeted-lensing
+  en:
+    title: Gravitational lensing
+    question: How can we find a faint second signal from a merger we have already detected?
+    detail: I developed TESLA and led the development of TESLA-X. Both methods use the properties of a known merger to search for weaker images that a broad search might miss.
+  ja:
+    title: 重力レンズ効果
+    question: 同じ合体から届いたもう一つの信号が、雑音に埋もれていたら？
+    detail: すでに捉えた信号から連星の質量などを推定し、探す波形を絞り込みます。この考えをもとに探索手法 TESLA を考案し、後継の TESLA-X の開発を主導しました。
+- slug: low-latency
+  en:
+    title: Rapid alerts
+    question: How can we alert astronomers in time to catch the fading light from a merger?
+    detail: I help integrate KAGRA into the LVK rapid-alert system. We replay data and add simulated signals to test the entire route from a candidate detection to a public alert.
+  ja:
+    title: 重力波の速報配信
+    question: 合体に伴う光が弱まる前に、世界の観測者に知らせるには？
+    detail: 日本の重力波望遠鏡 KAGRA の観測データを国際観測網の速報システムに組み込む作業を進めています。模擬信号を使い、候補の検出から速報の配信までの一連の流れを検証します。
+- slug: sky-localization
+  en:
+    title: Sky localization
+    question: How does adding a detector in Japan change where telescopes need to look?
+    detail: I study how arrival times and signal strengths at different detectors constrain the direction of a source. Try comparing sky maps for the same simulated merger at three levels of detector sensitivity.
+  ja:
+    title: 重力波源の位置推定
+    question: 日本の KAGRA が加わると、どこまで重力波源の位置を絞れるのか？
+    detail: 各地の検出器に重力波が届く時刻と振幅の違いから、波が来た方向を推定します。同じ連星合体に対して、KAGRA の感度を変えたときの推定結果を天球図で比べられます。

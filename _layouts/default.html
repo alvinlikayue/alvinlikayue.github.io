@@ -1,20 +1,35 @@
+{% assign home = '/' %}
+{% assign title = page.seo_title %}
+{% assign revision = site.github.build_revision | default: 'local' | slice: 0, 12 %}
+{% if page.lang == 'ja' %}{% assign home = '/ja/' %}{% endif %}
+{% assign description = page.description %}
+{% if page.layout == 'post' %}
+    {% assign excerpt = page.excerpt | strip_html | strip | strip_newlines | truncate: 150 %}
+    {% assign description = description | default: excerpt %}
+{% endif %}
+{% unless title %}
+    {% capture title %}{{ page.title }} | {% if page.lang == 'ja' %}{{ site.author.name_ja }} · {% endif %}{{ site.title }}{% endcapture %}
+{% endunless %}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: 'en' }}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="{{ page.description | default: site.description }}">
-    <title>{% if page.seo_title %}{{ page.seo_title }}{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+    <meta name="description" content="{{ description | default: site.description | escape }}">
+    <title>{{ title | escape }}</title>
     <link rel="canonical" href="{{ page.url | absolute_url }}">
-    {% if page.alternate_url %}
-        <link rel="alternate" hreflang="{% if page.lang == 'ja' %}en{% else %}ja{% endif %}" href="{{ page.alternate_url | absolute_url }}">
+    {% if page.alternate_url and page.alternate_url != empty %}
+        <link rel="alternate" hreflang="{% if page.lang == 'ja' %}en{% else %}ja{% endif %}" href="{{ page.alternate_url | absolute_url | escape }}">
         <link rel="alternate" hreflang="{{ page.lang | default: 'en' }}" href="{{ page.url | absolute_url }}">
-        <link rel="alternate" hreflang="x-default" href="{% if page.lang == 'ja' %}{{ page.alternate_url | absolute_url }}{% else %}{{ page.url | absolute_url }}{% endif %}">
+        <link rel="alternate" hreflang="x-default" href="{% if page.lang == 'ja' %}{{ page.alternate_url | absolute_url | escape }}{% else %}{{ page.url | absolute_url }}{% endif %}">
     {% endif %}
-    <meta property="og:title" content="{% if page.seo_title %}{{ page.seo_title }}{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">
-    <meta property="og:description" content="{{ page.description | default: site.description }}">
+    <meta property="og:title" content="{{ title | escape }}">
+    <meta property="og:description" content="{{ description | default: site.description | escape }}">
     <meta property="og:url" content="{{ page.url | absolute_url }}">
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+    <meta property="og:locale" content="{% if page.lang == 'ja' %}ja_JP{% else %}en_US{% endif %}">
+    <meta property="og:image" content="{{ page.image | default: '/assets/images/alvin_profile.jpg' | absolute_url | escape }}">
+    <link rel="icon" href="{{ '/assets/graphics/mark.svg' | relative_url }}" type="image/svg+xml">
     <meta property="og:site_name" content="{{ site.title }}">
     <meta name="twitter:card" content="summary">
     {% if page.person_schema %}
@@ -25,14 +40,15 @@
       "name": "Alvin Ka Yue Li",
       "alternateName": [
         "Alvin K. Y. Li",
-        "Alvin Li"
+        "Alvin Li",
+        {{ site.author.name_ja | jsonify }}
       ],
       "url": "{{ '/' | absolute_url }}",
       "image": "{{ '/assets/images/alvin_profile.jpg' | absolute_url }}",
-      "jobTitle": "Project Assistant Professor",
+      "jobTitle": "{% if page.lang == 'ja' %}特任助教{% else %}Project Assistant Professor{% endif %}",
       "affiliation": {
         "@type": "Organization",
-        "name": "Research Center for the Early Universe (RESCEU), Graduate School of Science, The University of Tokyo",
+        "name": "{% if page.lang == 'ja' %}東京大学大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU）{% else %}Research Center for the Early Universe (RESCEU), Graduate School of Science, The University of Tokyo{% endif %}",
         "url": "https://www.resceu.s.u-tokyo.ac.jp/"
       },
       "worksFor": {
@@ -56,57 +72,48 @@
     }
     </script>
     {% endif %}
-    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ revision }}">
 </head>
-<body>
-    <input class="menu-state" type="checkbox" id="menu-state" aria-label="Toggle navigation">
-
-    <aside class="sidebar" aria-label="Primary navigation">
-        <label class="menu-toggle" for="menu-state">Menu</label>
-
-        <a class="sidebar-title" href="{% if page.lang == 'ja' %}{{ '/ja/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
-            <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="">
-            <span>
-                <strong>{{ site.title }}</strong>
-                <small>{% if page.lang == 'ja' %}重力波物理学{% else %}Gravitational-wave physics{% endif %}</small>
-            </span>
-        </a>
-
-        <nav class="site-nav">
-            {% assign navigation_items = site.navigation %}
-            {% if page.lang == 'ja' %}
-                {% assign navigation_items = site.navigation_ja %}
+<body id="top" class="page-{{ page.nav_key | default: 'article' }}">
+    <a class="skip-link" href="#content">{% if page.lang == 'ja' %}本文へ移動{% else %}Skip to content{% endif %}</a>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="wordmark" href="{{ home | relative_url }}"{% if page.nav_key == 'home' %} aria-current="page"{% endif %} aria-label="{{ site.title }} {% if page.lang == 'ja' %}ホーム{% else %}home{% endif %}">
+                <img src="{{ '/assets/graphics/mark.svg' | relative_url }}" alt="" width="46" height="36">
+                <span lang="en">{{ site.title }}</span>
+            </a>
+            {% if page.alternate_url and page.alternate_url != empty %}
+            <a class="language-switch" href="{{ page.alternate_url | relative_url | escape }}">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12H22"/>
+                </svg>
+                {% if page.lang == 'ja' %}<span lang="en">English</span>{% else %}<span lang="ja">日本語</span>{% endif %}
+            </a>
             {% endif %}
-            {% for item in navigation_items %}
-                <a href="{{ item.url | relative_url }}" {% if page.nav_key == item.key %}aria-current="page"{% endif %}>{{ item.title }}</a>
-            {% endfor %}
-        </nav>
+            <button class="nav-toggle" type="button" hidden aria-controls="site-nav" aria-expanded="false" aria-label="{% if page.lang == 'ja' %}メニュー{% else %}Menu{% endif %}">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path class="open-icon" d="M2 5h20M2 12h20M2 19h20"/><path class="close-icon" d="M4 4l16 16M4 20L20 4"/>
+                </svg>
+            </button>
+            {% include navigation.html %}
+        </div>
+    </header>
 
-        {% if page.alternate_url %}
-            <div class="language-switch" aria-label="Language switch">
-                {% if page.lang == 'ja' %}
-                    <a href="{{ page.alternate_url | relative_url }}">English</a>
-                    <span aria-current="true">日本語</span>
-                {% else %}
-                    <span aria-current="true">English</span>
-                    <a href="{{ page.alternate_url | relative_url }}">日本語</a>
-                {% endif %}
-            </div>
+    <main class="page-shell wrap" id="content" tabindex="-1">
+        {% if page.nav_key == 'interests' and page.url contains '/interests/' and page.url != '/interests/' and page.url != '/ja/interests/' %}
+        <a href="{{ home | append: 'interests/' | relative_url }}" class="back-link">&larr; {% if page.lang == 'ja' %}研究テーマ一覧{% else %}Research topics{% endif %}</a>
         {% endif %}
-    </aside>
-
-    <main class="page-shell" id="content">
-        <article class="content-panel">
-            {{ content }}
-        </article>
+        {{ content }}
     </main>
 
-    <script src="{{ '/assets/js/slideshow.js' | relative_url }}"></script>
-    <script src="{{ '/assets/js/mentor-map.js' | relative_url }}"></script>
-
     <footer class="site-footer">
-        <span>&copy; {{ "now" | date: "%Y" }} {{ site.title }}</span>
-        <span>Built with GitHub Pages.</span>
+        <div class="wrap footer-inner">
+            <span>&copy; {{ "now" | date: "%Y" }} {{ site.title }}</span>
+            <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+            <a href="#top">{% if page.lang == 'ja' %}ページ上部へ{% else %}Back to top{% endif %} &uarr;</a>
+        </div>
     </footer>
+    <script src="{{ '/assets/js/navigation.js' | relative_url }}?v={{ revision }}"></script>
+    {% if content contains 'data-slideshow' %}<script src="{{ '/assets/js/slideshow.js' | relative_url }}?v={{ revision }}"></script>{% endif %}
 </body>
 </html>

@@ -1,0 +1,11 @@
+<div class="slideshow sky-maps" data-slideshow data-label="{% if page.lang == 'ja' %}KAGRA の感度{% else %}KAGRA sensitivity{% endif %}">
+  {% for map in site.data.localization.maps %}
+  {% capture range %}{% if map.range == 0 %}{% if page.lang == 'ja' %}KAGRA なし{% else %}No KAGRA{% endif %}{% else %}{{ map.range }} Mpc{% endif %}{% endcapture %}
+  <figure class="slideshow-slide" data-option="{{ range }}">
+    <a href="{{ '/assets/images/' | append: map.file | relative_url }}">
+      <img loading="lazy" src="{{ '/assets/images/' | append: map.file | relative_url }}" alt="{% if page.lang == 'ja' %}{{ range }} の場合の天球図。{% if map.range == 0 %}候補領域は弧を描いて広がっています。{% else %}候補領域は星印の付近に集中しています。{% endif %}{% else %}{{ range }} sky map. {% if map.range == 0 %}The region stretches across the sky in an arc.{% else %}The region is concentrated around the star.{% endif %}{% endif %}">
+    </a>
+    <figcaption class="caption">{{ range }} · {% if page.lang == 'ja' %}<span class="nowrap">90%信用領域の面積</span> <strong>{{ map.area }} 平方度</strong>{% else %}90% credible area <strong>{{ map.area }} deg²</strong>{% endif %}</figcaption>
+  </figure>
+  {% endfor %}
+</div>

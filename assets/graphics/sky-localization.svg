@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 146" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#d4e9fa"/><stop offset="1" stop-color="#eef5fb"/>
+    </radialGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r=".75" fill="#779bc0" opacity=".5"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="146" fill="url(#glow)"/>
+  <rect width="360" height="146" fill="url(#dots)"/>
+  <ellipse cx="180" cy="73" rx="130" ry="61" fill="#eef8ff" stroke="#175ba9" stroke-width="1.6"/>
+  <g stroke="#75aecf" stroke-width=".9">
+    <path d="M50 73H310M67 43H293M67 103H293M95 27H265M95 119H265"/>
+    <path d="M180 12V134"/>
+    <ellipse cx="180" cy="73" rx="41" ry="61"/><ellipse cx="180" cy="73" rx="75" ry="61"/><ellipse cx="180" cy="73" rx="104" ry="61"/>
+  </g>
+  <path d="M84 39Q106 12 162 41C191 57 186 106 235 119C200 121 185 97 160 70S109 29 84 39Z" fill="#6aa9e2" fill-opacity=".55" stroke="#175ba9" stroke-width="1.6"/>
+  <path d="M112 33C144 23 173 49 179 82C160 57 148 39 112 33Z" fill="#2f7ac7" stroke="#175ba9"/>
+  <path d="M155 39l2.7 7 7 .5-5.4 4.8 1.5 7-5.8-3.8-6 3.8 1.6-7-5.6-4.8 7-.5Z" fill="#b4442e" stroke="white" stroke-width="1.6"/>
+</svg>

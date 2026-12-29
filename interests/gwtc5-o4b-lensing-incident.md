@@ -14,7 +14,7 @@ description: "A first-person account of Alvin Ka Yue Li's role in the GWTC-5/O4b
     <h1>GWTC-5 / O4b Lensing Incident</h1>
     <p class="lead">This is my account of a difficult moment in the LVK gravitational-wave lensing program, where I pushed for stronger statistical validation, clearer governance, and fairer treatment of the people carrying the O4b paper.</p>
   </div>
-  <div class="incident-status-panel" aria-label="Incident summary">
+  <div class="incident-status-panel" role="group" aria-label="Incident summary">
     <div class="incident-status-row">
       <span>Scientific validation</span>
       <strong>Unresolved pressure point</strong>
@@ -63,7 +63,7 @@ My minimum scientific expectation was a documented validation path: calibration 
 
 This became difficult because the O4b paper was already mature in many respects. Analyses had progressed, writing work had accumulated, and the collaboration needed a publication strategy. But maturity is not the same as validation. I believed that delaying or merging the paper would only be justified if the extra time came with explicit validation deliverables, not if it merely moved the problem into the future.
 
-<div class="validation-diagram" aria-label="Validation chain">
+<div class="validation-diagram" role="group" aria-label="Validation chain">
   <div>
     <span class="diagram-step">01</span>
     <strong>Tier 1 ranking</strong>
@@ -93,7 +93,7 @@ This became difficult because the O4b paper was already mature in many respects.
 
 <p>I pushed because silence would have been easier but wrong. The collaboration needed to hear that a paper-team commitment cannot be expanded indefinitely without consultation, that validation cannot be deferred indefinitely without consequences, and that strong evidentiary language requires a defensible statistical foundation.</p>
 
-<div class="process-map" aria-label="Process map">
+<div class="process-map" role="group" aria-label="Process map">
   <div class="process-node process-self">
     <span>My position</span>
     <strong>Validation first</strong>
@@ -223,5 +223,5 @@ My effort was to move the group toward a different operating model:
 
 <ul class="list-clean">
   <li><strong><a href="{{ '/interests/targeted-lensing/' | relative_url }}">Gravitational-wave lensing research</a></strong><br><span class="meta">Technical background on TESLA, TESLA-X, repeated-signal localization, and observing-run lensing papers.</span></li>
-  <li><strong><a href="{{ '/research/' | relative_url }}">Research summary</a></strong><br><span class="meta">Broader overview of my gravitational-wave data-analysis work.</span></li>
+  <li><strong><a href="{{ '/research/' | relative_url }}">Selected publications</a></strong><br><span class="meta">Journal articles and preprints on gravitational-wave data analysis.</span></li>
 </ul>

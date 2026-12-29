@@ -16,6 +16,10 @@ bundle exec jekyll serve
 Open `http://localhost:4000`. To build without starting a server, run
 `bundle exec jekyll build`. Generated files live in `_site/`.
 
+After a build, run `bundle exec ruby _scripts/check_site.rb` to check the
+generated pages for missing local links, assets, section anchors, translation
+links and language metadata. The check works offline and uses the existing bundle.
+
 ## Blog editor
 
 The public blog lives at `/blog/` and `/ja/blog/`. Use the Decap CMS editor at
@@ -96,11 +100,26 @@ site layout. No example entries have been published.
 
 ## Site structure
 
-- `_config.yml`: site settings, navigation, and blog defaults.
-- `_layouts/default.html`: shared page layout and SEO metadata.
-- `_layouts/post.html`: blog article layout.
-- `assets/css/style.css`: shared responsive styles.
-- `assets/js/`: slideshows and the mentoring map.
-- `reference/`: local reference files excluded from Git and builds.
+The English and Japanese versions of each page have matching `nav_key` values.
+Set `lang` to `en` or `ja` and point `alternate_url` to the other page's published
+path. The Research and Publications sections keep their original URLs at
+`/interests/` and `/research/`, with equivalent paths under `/ja/`.
 
-This README is excluded from the published website.
+Edit the shared content in `_data/` to update both languages at once.
+
+| File | What to edit |
+| --- | --- |
+| `topics.yml` | Research questions, introductions and links from the homepage |
+| `publications.yml` | Paper citations, Japanese headings and summaries in both languages. Quote arXiv IDs to preserve trailing zeros. Use `topic` and an optional `section` for the research link. |
+| `cv.yml` | Appointments, degrees, collaboration roles and awards |
+| `mentoring.yml` | Student names, affiliations, dates and co-mentors |
+| `galleries.yml` | Images in `assets/images/` and captions in both languages |
+| `localization.yml` | Published population medians and a separate set of example maps from the first preprint |
+
+Navigation and blog defaults live in `_config.yml`. Shared markup lives in
+`_layouts/` and `_includes/`. The stylesheet in `assets/css/style.css` covers
+desktop, mobile and print. Research illustrations live in `assets/graphics/`.
+The menu and figure controls use `assets/js/navigation.js` and
+`assets/js/slideshow.js`. Without JavaScript the links and figures remain visible.
+
+This README and the local `reference/` directory are excluded from the build.

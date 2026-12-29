@@ -1,0 +1,75 @@
+appointments:
+  - en: Project Assistant Professor, Research Center for the Early Universe (RESCEU), The University of Tokyo
+    ja: 東京大学大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU）特任助教
+    dates: { en: "Sep 2026 – present", ja: "2026年9月〜現在" }
+  - en: Visiting Collaborative Researcher, Research Center for the Early Universe, The University of Tokyo
+    ja: 東京大学大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU）客員共同研究員
+    dates: { en: "Sep 2024 – Aug 2026", ja: "2024年9月〜2026年8月" }
+  - en: Researcher, The Chinese University of Hong Kong
+    ja: 香港中文大学 研究員
+    dates: { en: "Jun – Aug 2024", ja: "2024年6月〜8月" }
+education:
+  - en: PhD in Physics, California Institute of Technology
+    ja: カリフォルニア工科大学 博士（物理学）
+    dates: { en: "Sep 2019 – Jun 2024", ja: "2019年9月〜2024年6月" }
+  - en: MS in Physics, California Institute of Technology
+    ja: カリフォルニア工科大学 修士（物理学）
+    dates: { en: "Sep 2019 – Jun 2023", ja: "2019年9月〜2023年6月" }
+  - en: BSc in Physics, The Chinese University of Hong Kong
+    ja: 香港中文大学 学士（物理学）
+    dates: { en: "Sep 2015 – Aug 2019", ja: "2015年9月〜2019年8月" }
+service:
+  - en: Co-chair, LVK Gravitational-Wave Lensing Working Group
+    ja: LVK 重力レンズ研究グループ 共同議長
+    dates: { en: "Sep 2026 – present", ja: "2026年9月〜現在" }
+  - en: KAGRA co-chair, LVK Low-Latency Alert and Electromagnetic Follow-up Group
+    ja: LVK 低遅延アラート・電磁波追観測グループ 共同議長（KAGRA 代表）
+    dates: { en: "Feb 2025 – present", ja: "2025年2月〜現在" }
+  - en: Co-organizer and lecturer, Gravitational Wave Open Data Workshop, Tokyo
+    ja: 重力波オープンデータワークショップ（東京）共同主催・講師
+    dates: { en: "25 Apr 2026", ja: "2026年4月25日" }
+  - en: Editorial team chair, LVK O4b lensing paper
+    ja: LVK 第4次観測期間（O4b）の重力レンズ論文 編集チーム責任者
+    dates: { en: "2025–2026", ja: "2025〜2026年" }
+  - en: Host supervisor, CUHK–UTokyo Summer Undergraduate Research Exchange Programme
+    ja: 香港中文大学・東京大学 学部生夏季研究交流プログラム 受入指導教員
+    dates: { en: "Summer 2025", ja: "2025年夏" }
+  - en: Analyst and editorial team member, LVK O3b and O4a lensing papers
+    ja: LVK の O3b・O4a 重力レンズ論文 解析・編集担当
+    dates: { en: "2023–2025", ja: "2023〜2025年" }
+  - en: Lead developer and analyst, LVK targeted search for subthreshold lensed signals
+    ja: LVK の微弱な重力レンズ信号の探索手法 開発責任者・解析担当
+    dates: { en: "2021–2023", ja: "2021〜2023年" }
+awards:
+  - title: Best Presentation Award
+    en: 33rd Workshop on General Relativity and Gravitation in Japan (JGRG)
+    ja: 第33回日本一般相対論・重力研究会（JGRG）
+    dates: { en: "Dec 2024", ja: "2024年12月" }
+  - title: Croucher Postdoctoral Fellowship
+    en: Croucher Foundation
+    ja: Croucher Foundation
+    dates: { en: "Apr 2024", ja: "2024年4月" }
+  - title: ARC Course Teaching Compliment
+    en: California Institute of Technology · Ph 106a
+    ja: カリフォルニア工科大学（Ph 106a 担当）
+    dates: { en: "Jun 2023", ja: "2023年6月" }
+  - title: Certificate of Appreciation for Outreach
+    en: Pasadena City College
+    ja: パサデナ・シティ・カレッジ
+    dates: { en: "Apr 2023", ja: "2023年4月" }
+  - title: Danny Koh Graduate Fellowship
+    en: California Institute of Technology
+    ja: カリフォルニア工科大学
+    dates: { en: "Jun 2020", ja: "2020年6月" }
+  - title: ASCIT Teaching Award
+    en: California Institute of Technology
+    ja: カリフォルニア工科大学
+    dates: { en: "Jun 2020", ja: "2020年6月" }
+  - title: Dr Thomas Cheung Postgraduate Scholarship
+    en: The Chinese University of Hong Kong
+    ja: 香港中文大学
+    dates: { en: "Aug 2019", ja: "2019年8月" }
+  - title: LIGO Summer Undergraduate Research Fellowship
+    en: California Institute of Technology
+    ja: カリフォルニア工科大学
+    dates: { en: "Jun 2018", ja: "2018年6月" }

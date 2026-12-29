@@ -1,0 +1,16 @@
+{% assign prefix = '/' %}{% if page.lang == 'ja' %}{% assign prefix = '/ja/' %}{% endif %}
+<div class="topics{% unless page.nav_key == 'home' %} topics-expanded{% endunless %}">
+  {% for topic in site.data.topics %}
+  {% assign copy = topic[page.lang] %}
+  <article class="topic">
+    <img src="{{ '/assets/graphics/' | append: topic.slug | append: '.svg' | relative_url }}" alt="" width="360" height="146">
+    <div>
+      {% if page.nav_key == 'home' %}<h3>{% else %}<h2>{% endif %}
+        <a href="{{ prefix | append: 'interests/' | append: topic.slug | append: '/' | relative_url }}">{{ copy.title }} <span aria-hidden="true">→</span></a>
+      {% if page.nav_key == 'home' %}</h3>{% else %}</h2>{% endif %}
+      <p>{{ copy.question }}</p>
+      {% unless page.nav_key == 'home' %}<p>{{ copy.detail }}</p>{% endunless %}
+    </div>
+  </article>
+  {% endfor %}
+</div>

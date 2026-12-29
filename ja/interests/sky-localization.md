@@ -1,85 +1,52 @@
 ---
 layout: default
-title: 天空位置推定
+title: 重力波源の位置推定
 nav_key: interests
 permalink: /ja/interests/sky-localization/
 lang: ja
 alternate_url: /interests/sky-localization/
-description: "Alvin Ka Yue Li による重力波源の天空位置推定と追観測研究。"
+description: "KAGRA が重力波源の位置推定にどう役立つかを、中性子星連星の合体シミュレーションと天球図を使って解説します。"
 ---
 
-# 天空位置推定
+# 重力波源の位置推定
 
-<p class="lead">検出器配置と感度が重力波スカイマップをどう形作るかを、電磁波追観測とレンズ効果を考慮した位置推定に重点を置いて研究しています。</p>
+<p class="lead">重力波を捉えたとき、望遠鏡をどこに向ければよいでしょうか。空の広い範囲をくまなく観測するには時間がかかります。光が弱まる前に合体の現場を見つけるには、観測する範囲を早い段階で絞り込む必要があります。</p>
 
-<div class="research-summary">
-  <div>
-    <span class="summary-label">主題</span>
-    <strong>LVK 天空位置推定</strong>
-  </div>
-  <div>
-    <span class="summary-label">主要結果</span>
-    <strong>KAGRA は基線と相補的なアンテナ応答を加える</strong>
-  </div>
-  <div>
-    <span class="summary-label">用途</span>
-    <strong>マルチメッセンジャー天文学と強レンズ追観測</strong>
-  </div>
+## 日本に検出器があることの意味
+
+重力波は、世界各地の検出器にわずかに異なる時刻に届きます。二つの検出器で到着時刻の差を測っても、同じ差を生む方向は天球上に円を描くように広がります。
+
+米国の LIGO とイタリアの Virgo に日本の KAGRA が加わると、新たな組み合わせで時刻の差を測れます。検出器ごとに重力波を捉えやすい方向も異なるため、信号の強さを比べることでも候補を絞れます。
+
+## KAGRA の感度が上がるとどうなるか
+
+二つの中性子星が合体する様子を1万件シミュレーションし、米国の LIGO 2台とイタリアの Virgo のデータは同じまま、KAGRA の感度だけを変えて重力波源の位置を推定しました。
+
+下のグラフは、米欧の3台を合わせた信号対雑音比が8以上の7,442件を対象に、重力波源が90%の確率で含まれる領域（90%信用領域）の面積を比べたものです。棒が短いほど、望遠鏡で探す範囲が狭くなります。
+
+{% include localization-chart.html %}
+
+この条件では、KAGRA の観測可能距離を30 Mpc としたとき、90%信用領域が100平方度以内に収まる割合は、KAGRA を使わない場合の42.9%から55.0%に増えました。感度が上がるにつれて、より多くの天体を限られた視野で追観測できるようになります。
+
+## 一つの合体を天球図で比べる
+
+同じ模擬信号でも、KAGRA の感度によって重力波源の推定位置はどう変わるでしょうか。星印はシミュレーションで設定した天体の位置、黒い線は確率が50%と90%になる領域の境界です。
+
+{% include sky-maps.html %}
+
+<p class="caption">天球図は<a href="https://arxiv.org/pdf/2604.13580v1#page=8">プレプリント初版の図7</a>から抜粋した、1件の合体の例です。上の棒グラフには、解析を見直した後の出版版に基づき、7,442件の中央値を示しています。</p>
+
+<details class="supporting-figures">
+  <summary>初版の補足図を見る</summary>
+  {% include gallery.html name="early-maps" %}
+</details>
+
+## 同じ天体から重力波が何度も届く場合
+
+重力レンズ効果で同じ合体から複数の信号が届くと、それぞれの観測結果を組み合わせて、さらに範囲を絞り込めます。候補となる銀河の数が減れば、望遠鏡でどの銀河から調べるかを決めやすくなります。
+
+<div class="link-row">
+  <a href="{{ '/ja/interests/targeted-lensing/#localization' | relative_url }}">複数の重力レンズ像を使った位置推定 →</a>
+  <a href="{{ '/ja/interests/low-latency/' | relative_url }}">重力波の速報配信 →</a>
+  <a href="{{ '/ja/research/' | relative_url }}">主な論文 →</a>
 </div>
-
-このディレクトリの KAGRA 感度研究は、検出器ネットワークの効果を直接定量化しています。連星中性子星の注入信号と放射計的・コヒーレンスに基づく位置推定手法を用い、KAGRA の感度を 1 から 250 Mpc まで変化させたときに天空面積がどう変わるかを追跡しました。重要なのは単一のしきい値ではなく、連続的な改善です。現在の KAGRA の約 10 Mpc 程度のスケールでも、追加の基線とアンテナパターンにより測定可能な位置推定能力が得られます。
-
-## なぜ重要か
-
-天空位置推定は、トリガーと有用な追観測キャンペーンをつなぐボトルネックです。強レンズ系では、像を同定するときにも、その像を母銀河やレンズモデルに結びつけるときにも重要です。通常の連星中性子星の位置推定を改善する検出器幾何の効果は、レンズイベント追観測の基盤にもなります。
-
-## 代表的な論文
-
-<ul class="list-clean">
-  <li><strong><a href="https://arxiv.org/abs/2604.13580">Investigating the effect of sensitivity of KAGRA on sky localization of gravitational-wave sources from compact binary coalescences</a></strong><br><span class="meta">KAGRA の感度と基線が連星中性子星信号の位置推定をどう改善するかを定量化。</span></li>
-  <li><strong><a href="{{ '/ja/interests/targeted-lensing/' | relative_url }}">強レンズ位置推定研究</a></strong><br><span class="meta">複数のレンズ像を組み合わせることで追観測用の天空面積が縮小することを示します。</span></li>
-  <li><strong><a href="https://arxiv.org/abs/2308.04545">Low-latency gravitational wave alert products and their performance at the time of the fourth LIGO-Virgo-KAGRA observing run</a></strong><br><span class="meta">追観測に役立つためには天空位置推定が迅速に利用可能である必要があることを示します。</span></li>
-</ul>
-
-<div class="split-feature">
-  <div>
-    <p>KAGRA 位置推定論文では、ネットワーク側の機構を明示しました。KAGRA は異なるアンテナパターンと新しい幾何学的基線を加えるため、比較的弱い検出器でも天空上のタイミング縮退を減らせます。</p>
-    <p>イベントごとのスカイマップも同じ傾向を視覚的に示します。KAGRA の感度が上がるにつれて、リング状の事後分布がよりコンパクトになります。強レンズ追観測にとって、これは理論上の候補を観測対象へ近づける差です。</p>
-  </div>
-  <div class="slideshow" data-slideshow data-interval="4800">
-    <figure class="slideshow-slide">
-      <img src="{{ '/assets/images/kagra_skyloc_antenna_pattern.png' | relative_url }}" alt="LVK 検出器のアンテナ応答パターン">
-      <figcaption class="caption">LVK 検出器のアンテナ応答パターン、<a href="https://arxiv.org/abs/2604.13580">arXiv:2604.13580</a>。</figcaption>
-    </figure>
-    <figure class="slideshow-slide">
-      <img src="{{ '/assets/images/kagra_skyloc_fraction_le_100_hlvk.png' | relative_url }}" alt="100平方度以内に位置推定されたイベント割合">
-      <figcaption class="caption">100 deg<sup>2</sup> 以内に位置推定されたイベント割合、<a href="https://arxiv.org/abs/2604.13580">arXiv:2604.13580</a>。</figcaption>
-    </figure>
-    <figure class="slideshow-slide">
-      <img src="{{ '/assets/images/kagra_skyloc_median_area_hlvk.png' | relative_url }}" alt="KAGRA レンジに対する90パーセント信用領域面積の中央値">
-      <figcaption class="caption">KAGRA レンジに対する 90% 信用領域面積の中央値、<a href="https://arxiv.org/abs/2604.13580">arXiv:2604.13580</a>。</figcaption>
-    </figure>
-    <figure class="slideshow-slide">
-      <img src="{{ '/assets/images/kagra_skyloc_skymap_1.png' | relative_url }}" alt="KAGRA の寄与なしのイベントごとのスカイマップ">
-      <figcaption class="caption">KAGRA の寄与なしのイベントごとのスカイマップ。</figcaption>
-    </figure>
-    <figure class="slideshow-slide">
-      <img src="{{ '/assets/images/kagra_skyloc_skymap_7.png' | relative_url }}" alt="中間的な KAGRA 感度でのイベントごとのスカイマップ">
-      <figcaption class="caption">中間的な KAGRA 感度でのイベントごとのスカイマップ。</figcaption>
-    </figure>
-    <figure class="slideshow-slide">
-      <img src="{{ '/assets/images/kagra_skyloc_skymap_13.png' | relative_url }}" alt="高い KAGRA 感度でのイベントごとのスカイマップ">
-      <figcaption class="caption">高い KAGRA 感度でのイベントごとのスカイマップ。</figcaption>
-    </figure>
-  </div>
-</div>
-
-<p>強レンズイベントでは、複数の像が同じ源について追加情報を与えるため、位置推定が改善します。実用上は、天空領域が小さくなり、母銀河ターゲティングやレンズ構造同定の可能性が高まります。</p>
-
-## 関連ページ
-
-<ul class="list-clean">
-  <li><strong><a href="{{ '/ja/research/' | relative_url }}">研究概要</a></strong><br><span class="meta">より広い技術的背景と出版物。</span></li>
-  <li><strong><a href="{{ '/ja/interests/targeted-lensing/' | relative_url }}">ターゲット型レンズ探索</a></strong><br><span class="meta">反復信号としきい値下イベント。</span></li>
-  <li><strong><a href="{{ '/ja/interests/low-latency/' | relative_url }}">低レイテンシ検出</a></strong><br><span class="meta">位置推定は迅速に利用できるときに最も有用です。</span></li>
-</ul>

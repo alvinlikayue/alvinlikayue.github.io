@@ -1,0 +1,68 @@
+- name: Peony Ka Kiu Lai
+  en: The Chinese University of Hong Kong, undergraduate
+  ja: 香港中文大学 学部生
+  dates: { en: Summer 2025 – present, ja: 2025年夏〜現在 }
+  mentors: Kipp Cannon, Otto A. Hannuksela
+- name: Elwin Ka Yue Li
+  en: The Chinese University of Hong Kong, MPhil
+  ja: 香港中文大学 修士課程（MPhil）
+  dates: { en: Summer 2025 – present, ja: 2025年夏〜現在 }
+  mentors: Kipp Cannon, Otto A. Hannuksela
+- name: Seonjun Kwon
+  en: RESCEU, The University of Tokyo, master’s
+  ja: 東京大学 RESCEU 修士課程
+  dates: { en: 2024 – present, ja: 2024年〜現在 }
+  mentors: Kipp Cannon
+- name: Wong Yin Lam
+  en: The Chinese University of Hong Kong, undergraduate
+  ja: 香港中文大学 学部生
+  dates: { en: 2024–2025, ja: 2024〜2025年 }
+  mentors: Otto A. Hannuksela
+- name: Haley Boswell
+  en: Santa Monica College, undergraduate
+  ja: サンタモニカ・カレッジ 学部生
+  dates: { en: LIGO SURF 2023, ja: 2023年 LIGO SURF }
+  mentors: Alan J. Weinstein
+- name: Aidan Chong
+  en: The Chinese University of Hong Kong, MPhil
+  ja: 香港中文大学 修士課程（MPhil）
+  dates: { en: LIGO SURF 2022 and summer 2023, ja: 2022年 LIGO SURF・2023年夏 }
+  mentors: Alan J. Weinstein
+- name: Diarmuid Eamonn O Foghlu
+  en: KU Leuven, master’s
+  ja: ルーヴェン・カトリック大学（KU Leuven）修士課程
+  dates: { en: 2021–2023, ja: 2021〜2023年 }
+  mentors: Tjonnie G. F. Li
+- name: Storm Colloms
+  en: University of Glasgow, PhD
+  ja: グラスゴー大学 博士課程
+  dates: { en: LIGO SURF 2021, ja: 2021年 LIGO SURF }
+  mentors: Alan J. Weinstein
+- name: Darin Mumma
+  en: Louisiana State University, PhD
+  ja: ルイジアナ州立大学 博士課程
+  dates: { en: LIGO SURF 2020, ja: 2020年 LIGO SURF }
+  mentors: Colm Talbot, Alan J. Weinstein
+- name: Juno C. L. Chan
+  en: PhD at the Niels Bohr Institute, followed by postdoctoral research at CUHK
+  ja: ニールス・ボーア研究所で博士号取得後、香港中文大学で博士研究員
+  dates: { en: Summer 2019, ja: 2019年夏 }
+  mentors: Tjonnie G. F. Li
+- name: Sonja O. T. Choi
+  en: University of Arizona, PhD
+  ja: アリゾナ大学 博士課程
+  dates: { en: Summer 2019, ja: 2019年夏 }
+  mentors: Tjonnie G. F. Li
+- name: Wing Lok Chan
+  dates: { en: Summer 2019, ja: 2019年夏 }
+  mentors: Tjonnie G. F. Li
+- name: Zhilong (Franklin) Wang
+  en: Texas A&M University, PhD
+  ja: テキサスA&M大学 博士課程
+  dates: { en: Summer 2019, ja: 2019年夏 }
+  mentors: Tjonnie G. F. Li
+- name: En-Tzu Lin
+  en: National Tsing Hua University, PhD
+  ja: 国立清華大学 博士課程
+  dates: { en: Summer 2019, ja: 2019年夏 }
+  mentors: Tjonnie G. F. Li

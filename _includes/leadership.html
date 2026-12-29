@@ -1,0 +1,26 @@
+<div class="leadership">
+  <ul class="positions">
+    <li>
+      {% if page.lang == 'ja' %}
+      <strong>低遅延アラート・電磁波追観測グループ 共同議長（KAGRA 代表）</strong>
+      <span lang="en">LVK Low-Latency Alert and Electromagnetic Follow-up Group</span>
+      {% else %}
+      <strong>KAGRA co-chair</strong>
+      <span>LVK Low-Latency Alert and Electromagnetic Follow-up Group</span>
+      {% endif %}
+    </li>
+    <li>
+      {% if page.lang == 'ja' %}
+      <strong>重力レンズ研究グループ 共同議長</strong>
+      {% else %}
+      <strong>Co-chair</strong>
+      {% endif %}
+      <span lang="en">LVK Gravitational-Wave Lensing Working Group</span>
+    </li>
+  </ul>
+  <div class="logos">
+    <img src="{{ '/assets/images/ligo.png' | relative_url }}" alt="LIGO" loading="lazy">
+    <img src="{{ '/assets/images/virgo.png' | relative_url }}" alt="Virgo" loading="lazy">
+    <img src="{{ '/assets/images/kagra.png' | relative_url }}" alt="KAGRA" loading="lazy">
+  </div>
+</div>

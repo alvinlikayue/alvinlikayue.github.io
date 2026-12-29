@@ -1,103 +1,56 @@
 ---
 layout: default
-title: 履歴書
+title: 経歴・受賞歴
 nav_key: cv
 permalink: /ja/cv/
 lang: ja
 alternate_url: /cv/
-description: "Alvin Ka Yue Li の履歴書。"
+description: "李 嘉譽（Alvin Ka Yue Li）の職歴、学歴、国際共同研究での役割、受賞歴、研究助成、講演、研究者番号。"
 ---
 
-# 履歴書
+# 経歴・受賞歴
 
-<p class="lead">現在の所属、学歴、受賞歴、識別子をまとめたページです。</p>
+<p class="lead">{{ site.author.name_ja }}（Alvin Ka Yue Li）<br>東京大学 RESCEU 特任助教</p>
 
-## 所属
+<nav class="jump-links" aria-label="経歴の目次">
+  <a href="#appointments">職歴</a><a href="#education">学歴</a><a href="#service">学術活動</a><a href="#funding">研究助成</a><a href="#awards">受賞歴</a><a href="#teaching">学生指導・講演</a><a href="#identifiers">研究者情報</a>
+</nav>
 
-<div class="timeline">
-  <div class="timeline-item">
-    <strong>東京大学 大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU） 特任助教</strong>
-    <span class="meta">2026年9月 - 現在</span>
-  </div>
-  <div class="timeline-item">
-    <strong>東京大学 大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU） 客員共同研究員</strong>
-    <span class="meta">2024年9月 - 2026年8月</span>
-  </div>
-  <div class="timeline-item">
-    <strong>香港中文大学 研究員</strong>
-    <span class="meta">2024年6月 - 2024年8月</span>
-  </div>
-</div>
+<h2 id="appointments">職歴</h2>
 
-## 学歴
+{% include cv-list.html section="appointments" %}
 
-<div class="timeline">
-  <div class="timeline-item">
-    <strong>カリフォルニア工科大学 物理学博士</strong>
-    <span class="meta">2024年6月</span>
-  </div>
-  <div class="timeline-item">
-    <strong>カリフォルニア工科大学 物理学修士</strong>
-    <span class="meta">2023年6月</span>
-  </div>
-  <div class="timeline-item">
-    <strong>香港中文大学 物理学学士</strong>
-    <span class="meta">2019年8月</span>
-  </div>
-</div>
+<h2 id="education">学歴</h2>
 
-## サービス
+{% include cv-list.html section="education" %}
 
-<ul class="list-clean">
-  <li><strong>Gravitational Wave Open Data Workshop Tokyo 2026 共同主催・講師</strong><br><span class="meta">2026年春</span></li>
-  <li><strong>LVK Low-Latency Alert and Electromagnetic Follow-up Group KAGRA 共同議長</strong><br><span class="meta">2025年2月 - 現在</span></li>
-  <li><strong>LVK Gravitational-Wave Lensing Working Group 共同議長</strong><br><span class="meta">2026年9月 - 現在</span></li>
-  <li><strong>LVK Collaboration O4b Lensing Paper Editorial Team Chair</strong><br><span class="meta">2025年 - 2026年</span></li>
-  <li><strong>CUHK-UTokyo Summer Undergraduate Research Exchange Programme 受入指導教員</strong><br><span class="meta">2025年夏</span></li>
-  <li><strong>LVK Collaboration O4a・O3b Lensing Papers 解析担当・Editorial Team Member</strong><br><span class="meta">2023年 - 2025年</span></li>
-  <li><strong>LVK Collaboration Targeted Sub-threshold Lensing Search 主開発者・解析担当</strong><br><span class="meta">2021年 - 2023年</span></li>
-</ul>
+[博士論文（Caltech、2024年）](https://researchmap.jp/alvinli/published_papers/53389565)
 
-## 研究資金
+<h2 id="service">国際共同研究・学術活動</h2>
 
-<ul class="list-clean">
-  <li>
-    <strong>Croucher Postdoctoral Fellowship</strong><br>
-    <span class="meta">Croucher Foundation, 2024年9月 - 2026年8月</span>
-    <ul class="list-clean">
-      <li><strong>目的</strong><br><span class="meta">香港外で自然科学、医学、技術分野のフルタイム研究を支援するポスドク向けフルコスト助成。</span></li>
-      <li><strong>年間生活手当</strong><br><span class="meta">年額 USD48,240。</span></li>
-      <li><strong>追加支援</strong><br><span class="meta">航空券、一回限りの到着手当、その他の手当。</span></li>
-    </ul>
-  </li>
-</ul>
+{% include cv-list.html section="service" %}
 
-## 受賞
+<h2 id="funding">研究助成</h2>
 
-<ul class="list-clean">
-  <li><strong>Best Presentation Award</strong><br><span class="meta">第33回一般相対論と重力研究会, 2024</span></li>
-  <li><strong>Croucher Postdoctoral Fellowship</strong><br><span class="meta">Croucher Foundation, 2024</span></li>
-  <li><strong>ARC Course Teaching Compliment</strong><br><span class="meta">California Institute of Technology, 2022-23 - Ph 106a での教育と支援に対する学生からの評価。</span></li>
-  <li><strong>Certificate of Appreciation for Outreach</strong><br><span class="meta">Pasadena City College, 2023</span></li>
-  <li><strong>Danny Koh Graduate Fellowship</strong><br><span class="meta">California Institute of Technology, 2020</span></li>
-  <li><strong>ASCIT Teaching Award</strong><br><span class="meta">California Institute of Technology, 2019-2020 - 学部生による優れた教育への表彰。</span></li>
-  <li><strong>Dr Thomas Cheung Postgraduate Scholarship</strong><br><span class="meta">香港中文大学, 2019</span></li>
-  <li><strong>LIGO Summer Undergraduate Research Fellowship</strong><br><span class="meta">California Institute of Technology, 2018</span></li>
-</ul>
+**[Croucher Postdoctoral Fellowship](https://croucher.org.hk/en/fellows-and-scholars/alvin-li)**（2024年9月〜2026年8月）
 
-## メンタリング
+[重力波の重力レンズ効果とマルチメッセンジャー天文学を用いて遠方の宇宙を探る研究](https://researchmap.jp/alvinli/research_projects/53389938)に対し、香港の Croucher Foundation から助成を受けました。
 
-<p>CUHK、RESCEU、Santa Monica College、KU Leuven、University of Glasgow、Louisiana State University、Niels Bohr Institute、University of Arizona、Texas A&amp;M University、National Tsing Hua University などから、14名以上の学部生・大学院生を重力波プロジェクトで指導または共同指導してきました。</p>
+<details>
+  <summary>フェローシップの内容</summary>
+  <p>香港以外の地域で自然科学・医学・工学分野の研究に専念する博士研究員を対象に、年間48,240米ドルの生活費のほか、渡航費や着任時の一時金などを支給する制度です。</p>
+</details>
 
-## 発表
+<h2 id="awards">受賞・奨学金採択歴</h2>
 
-<p>LVK Collaboration Meetings、Gravitational Wave Research Exchange Meeting、RESCEU Physics Seminar、香港中文大学、LIGO SURF での招待講演、および JGRG、APS April Meetings、LISA Sprint での発表を含め、20件以上の会議・ワークショップ・セミナー発表を行ってきました。</p>
+{% include cv-list.html section="awards" %}
 
-## 識別子
+<h2 id="teaching">学生指導・講演</h2>
 
-<ul class="list-clean">
-  <li><strong>ORCID</strong><br><a href="https://orcid.org/0000-0001-6728-6523">0000-0001-6728-6523</a></li>
-  <li><strong>研究者番号</strong><br><span class="meta">11041872</span></li>
-  <li><strong>J-GLOBAL ID</strong><br><a href="https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202601001437943245">202601001437943245</a></li>
-  <li><strong>researchmap 会員 ID</strong><br><span class="meta">R000099505</span></li>
-</ul>
+香港中文大学、東京大学をはじめとする各国の大学・研究機関で、14名以上の学部生・大学院生の重力波研究を指導・共同指導しました。[教育活動と学生指導の記録]({{ '/ja/teaching/#mentoring' | relative_url }})
+
+LVK の共同研究会議、重力波研究交流会、RESCEU の物理セミナー、香港中文大学、LIGO SURF などで招待講演を行いました。JGRG、米国物理学会（APS）4月会合、LISA Sprint での発表を含め、学会や研究会などでの発表は20件以上です。
+
+<h2 id="identifiers">研究者情報</h2>
+
+{% include identifiers.html %}

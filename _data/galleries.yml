@@ -1,0 +1,168 @@
+early-maps:
+  en: Supplementary figures from the original preprint
+  ja: プレプリント初版の補足図
+  slides:
+    - file: kagra_skyloc_antenna_pattern.png
+      en: The detectors respond most strongly to waves from different parts of the sky.
+      ja: 検出器ごとに、重力波を捉えやすい方向が異なります。
+    - file: kagra_skyloc_fraction_le_100_hlvk.png
+      en: Fraction of events localized within 100 square degrees in the original analysis.
+      ja: 初版の解析で、推定領域が100平方度以内に収まった事例の割合。
+    - file: kagra_skyloc_median_area_hlvk.png
+      en: The original analysis compared the median 90% credible area at different KAGRA ranges.
+      ja: 初版の解析で、KAGRA の観測可能距離を変えたときの90%信用領域の面積の中央値。
+tesla:
+  en: TESLA search
+  ja: TESLA の探索手法
+  slides:
+    - file: tesla_workflow_2021.png
+      en: TESLA uses a detected event to choose waveforms for a second search.
+      ja: 検出済みの信号をもとに、再探索に使う波形を選ぶ手順。
+    - file: tesla_targeted_bank_2021.png
+      en: The targeted templates occupy a small part of the original O3 template bank.
+      ja: O3 の探索で使った波形のうち、対象の天体に合わせて選んだ波形の分布。
+    - file: tesla_pe_bank_2021.png
+      en: Templates selected using parameter estimates compared with the original O3 bank.
+      ja: 天体のパラメータの推定値から選んだ波形と、O3 の探索に使った波形の比較。
+    - file: tesla_performance_targeted_2021.png
+      en: Search range for the full and targeted template banks at different false alarm rates.
+      ja: 誤警報率を変えたときの検出可能距離。全波形を使う探索と、波形を絞った探索を比較しています。
+teslax:
+  en: TESLA-X search
+  ja: TESLA-X の探索手法
+  slides:
+    - file: teslax_reduced_bank_2023.png
+      en: How TESLA-X selects a smaller set of template waveforms.
+      ja: TESLA-X で照合する波形を絞り込む仕組み。
+    - file: teslax_workflow_2311_06416.png
+      en: Steps in constructing the targeted waveform bank and population model.
+      ja: テンプレートバンクと母集団モデルを作る手順。
+    - file: teslax_template_bank_2023.png
+      en: Comparison of the original and targeted template banks.
+      ja: もとのテンプレートバンクと、対象を絞ったバンクの比較。
+    - file: teslax_sensitivity_m1m2_2023.png
+      en: Search range versus combined false alarm rate. The main TESLA-X bank gives the greatest range in this example.
+      ja: 誤警報率と検出可能距離の関係。この例では赤線の TESLA-X 標準モデルで最も遠くまで探せます。
+    - file: teslax_sensitivity_ae_2023.png
+      en: In this example the bank based on component masses reaches farther at the same false alarm rate.
+      ja: 別の例では、同じ誤警報率で比べると、個々の天体の質量を使ったモデル（青線）が最も遠くまで届きます。
+    - file: teslax_kde_mass_model_2023.png
+      en: A kernel density estimate provides a model of the source population.
+      ja: カーネル密度推定で求めた分布を母集団モデルに取り入れる手順。
+lensing:
+  en: Sky localization using multiple images
+  ja: 複数の重力レンズ像を用いた位置推定
+  slides:
+    - file: lensingloc_median_vs_n_split.png
+      en: The median 90% credible area decreases as we combine more images.
+      ja: 像を重ねるほど、90%信用領域の面積の中央値が小さくなります。
+    - file: lensingloc_cdf_2img_including_sub.png
+      en: Cumulative sky area distribution for two images, including faint signals below threshold.
+      ja: 検出基準に届かない信号も含め、二つの像から推定した領域の面積の累積分布。
+    - file: lensingloc_cdf_4img_including_sub.png
+      en: Cumulative sky area distribution for four images, including faint signals below threshold.
+      ja: 検出基準に届かない信号も含め、四つの像から推定した領域の面積の累積分布。
+    - file: lensingloc_hist_2img_combined.png
+      en: Distribution of sky areas for systems with two images.
+      ja: 二つの像から推定した領域の面積の分布。
+    - file: lensingloc_hist_4img_inclusive.png
+      en: Distribution of sky areas for systems with four images.
+      ja: 四つの像から推定した領域の面積の分布。
+ph106:
+  en: Teaching assistant evaluations for Ph 106a
+  ja: Ph 106a の授業評価
+  slides:
+    - file: ph106a_ta_ratings_2019_20.png
+      en: Student evaluations for Ph 106a in fall 2019.
+      ja: 2019年秋学期の Ph 106a で、受講生から寄せられた TA 評価。
+    - file: ph106a_ta_ratings_2022_23.png
+      en: Student evaluations for Ph 106a in fall 2022.
+      ja: 2022年秋学期の Ph 106a で、受講生から寄せられた TA 評価。
+surf:
+  en: LIGO summer research
+  ja: LIGO の夏季研究プログラム
+  slides:
+    - file: ligo_surf_2018_alvin.jpg
+      en: My first summer at LIGO SURF as an undergraduate researcher in 2018.
+      ja: 学部生として初めて参加した2018年の LIGO SURF。
+    - file: ligo_surf_2022_photo.jpg
+      en: Participants in LIGO SURF at Caltech in 2022.
+      ja: 2022年の LIGO SURF 参加者とカリフォルニア工科大学で。
+    - file: ligo_surf_2023_mentoring.jpeg
+      en: Mentoring at Caltech during LIGO SURF 2023.
+      ja: 2023年の LIGO SURF で学生の研究を指導している様子。
+    - file: ligo_surf_2023_lensing_lecture.png
+      en: Opening slide from my 2023 Physics of LIGO seminar on gravitational-wave lensing.
+      ja: 2023年の Physics of LIGO セミナーで重力レンズ効果を紹介したときのスライド。
+olympiad:
+  en: Hong Kong Physics Olympiad
+  ja: 香港物理オリンピックの指導風景と教材
+  slides:
+    - file: hkpho_students_classroom.jpg
+      en: Coaching the school team for the Hong Kong Physics Olympiad.
+      ja: 香港物理オリンピックに向けた授業の様子。
+    - file: hkpho_students_lecture_hall.jpg
+      en: Students attending a physics event in a lecture hall.
+      ja: 物理学の講演会に参加した生徒たち。
+    - file: hkpho_students_cuhk.jpg
+      en: A visit to The Chinese University of Hong Kong with the team.
+      ja: チームの生徒と香港中文大学を訪問。
+    - file: hkpho_students_science_festival.jpg
+      en: Olympiad students at a public science festival.
+      ja: 科学イベントに参加した生徒たち。
+    - file: hkpho_training_notes.png
+      en: Handwritten notes introducing vectors and physical quantities.
+      ja: ベクトルと物理量の関係を説明する手書きの講義ノート。
+    - file: hkpho_problem_set.png
+      en: A weekly problem set on vectors.
+      ja: ベクトルを扱った週ごとの演習問題。
+    - file: hkpho_problem_set_solutions.png
+      en: Worked solutions to the vector problems.
+      ja: ベクトルの問題の解き方を説明した解答例。
+    - file: hkpho_training_timetable.png
+      en: A weekly schedule of topics, exercises and progress tests.
+      ja: 各週のテーマと演習、確認テストをまとめた日程表。
+    - file: hkpho_mock_paper.png
+      en: Mock exam for the 2018 Hong Kong Physics Olympiad.
+      ja: 2018年の香港物理オリンピックに向けた模擬試験。
+relativity:
+  en: Special relativity textbook
+  ja: 特殊相対論の教科書
+  slides:
+    - file: relativity_book_cover.png
+      en: Cover of our introduction to special relativity.
+      ja: 特殊相対論の入門書の表紙。
+    - file: relativity_book_preface.png
+      en: The preface explains how a class project became a textbook.
+      ja: 授業の課題から教科書の出版に至るまでの経緯を紹介した序文。
+    - file: relativity_book_page5.png
+      en: An introduction to displacement, speed, velocity and acceleration.
+      ja: 変位、速さ、速度、加速度の違いを解説したページ。
+    - file: relativity_book_page7.png
+      en: A worked example of coordinate transformations and velocity addition.
+      ja: 座標変換と速度の合成を扱った例題。
+    - file: relativity_book_page11.png
+      en: Exercises with solutions for reviewing prerequisite concepts.
+      ja: 基礎知識を確認するための練習問題と解答。
+    - file: relativity_book_page13.png
+      en: A glossary of key terms.
+      ja: 重要な用語をまとめたページ。
+    - file: relativity_book_page15.png
+      en: Short questions for the classroom and independent study.
+      ja: 授業や自習で使える短い確認問題。
+blackhole:
+  en: Black hole lecture notes
+  ja: ブラックホールの撮影に関する講演資料
+  slides:
+    - file: blackhole_book_cover.png
+      en: Cover of the CUHK lecture booklet on imaging a black hole.
+      ja: ブラックホールの撮影をテーマにした公開講演の冊子。
+    - file: blackhole_book_page2.png
+      en: The equivalence principle and gravitational redshift.
+      ja: 等価原理と重力赤方偏移の解説。
+    - file: blackhole_book_page3.png
+      en: Schwarzschild black holes and how we can see evidence of them.
+      ja: シュワルツシルト・ブラックホールとその観測方法。
+    - file: blackhole_book_page4.png
+      en: Interferometry and the Event Horizon Telescope.
+      ja: 干渉計の仕組みとイベント・ホライズン・テレスコープ。

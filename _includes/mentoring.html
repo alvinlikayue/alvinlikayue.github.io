@@ -1,0 +1,21 @@
+{% if page.lang == 'ja' %}
+  {% assign headers = '氏名|所属・課程など|指導期間|共同指導者' | split: '|' %}
+{% else %}
+  {% assign headers = 'Student|Affiliation and background|Mentoring period|Co-mentors' | split: '|' %}
+{% endif %}
+<table class="mentoring">
+  <caption class="sr-only">{% if page.lang == 'ja' %}重力波研究の指導記録{% else %}Gravitational-wave research mentoring{% endif %}</caption>
+  <thead>
+    <tr>{% for label in headers %}<th scope="col">{{ label }}</th>{% endfor %}</tr>
+  </thead>
+  <tbody>
+    {% for student in site.data.mentoring %}
+    <tr>
+      <th scope="row" lang="en">{{ student.name | escape }}</th>
+      <td data-label="{{ headers[1] }}">{{ student[page.lang] | default: '—' | escape }}</td>
+      <td data-label="{{ headers[2] }}">{{ student.dates[page.lang] }}</td>
+      <td data-label="{{ headers[3] }}"><span lang="en">{{ student.mentors }}</span></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
