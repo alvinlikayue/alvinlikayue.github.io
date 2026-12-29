@@ -21,8 +21,8 @@ description: "Alvin Ka Yue Li の研究関心と代表的な出版物。"
   </div>
   <div>
     <span class="summary-label">共同研究での役割</span>
-    <strong>IGWN Low-Latency Alert Working Group KAGRA 共同議長</strong><br>
-    <strong>IGWN Gravitational Lensing Working Group 共同議長</strong>
+    <strong>LVK Low-Latency Alert and Electromagnetic Follow-up Group KAGRA 共同議長</strong><br>
+    <strong>LVK Gravitational-Wave Lensing Working Group 共同議長</strong>
   </div>
   <div>
     <span class="summary-label">手法</span>
@@ -45,7 +45,7 @@ description: "Alvin Ka Yue Li の研究関心と代表的な出版物。"
     <span class="research-number">02</span>
     <div>
       <h3>低レイテンシ検出とアラート基盤</h3>
-      <p>IGWN Low-Latency Alert Working Group の KAGRA 共同議長として、マルチメッセンジャー追観測のためのリアルタイム重力波検出とアラートワークフローを調整しています。パイプライン統合、検証、LVK 観測ランに向けた準備が含まれます。</p>
+      <p>LVK Low-Latency Alert and Electromagnetic Follow-up Group の KAGRA 共同議長として、マルチメッセンジャー追観測のためのリアルタイム重力波検出とアラートワークフローを調整しています。KAGRA のアラートシステムへの統合、パイプラインの検証、運用準備、追観測で利用できる迅速な天空位置推定をつなぐ取り組みです。</p>
     </div>
   </section>
 
@@ -61,7 +61,7 @@ description: "Alvin Ka Yue Li の研究関心と代表的な出版物。"
     <span class="research-number">04</span>
     <div>
       <h3>統計的に頑健なレンズ解析</h3>
-      <p>重力波レンズ候補の検証、背景推定、有意性評価に取り組んでいます。Mock Data Challenge や LVK 観測ランにおける共同研究全体の解析も含みます。</p>
+      <p>LVK Gravitational-Wave Lensing Working Group の共同議長として、重力レンズの兆候を探す国際共同研究の調整に携わっています。研究では、候補の検証、背景推定、有意性評価に取り組み、イベント間の類似性が共通のレンズ源を示すのか、偶然にも生じうるのかを検討しています。</p>
     </div>
   </section>
 </div>
@@ -72,7 +72,7 @@ description: "Alvin Ka Yue Li の研究関心と代表的な出版物。"
   <article class="publication">
     <h3>Investigating the effect of sensitivity of KAGRA on sky localization of gravitational-wave sources from compact binary coalescences</h3>
     <p class="authors">Alvin K. Y. Li, Peony K. K. Lai, Elwin K. Y. Li, Otto A. Hannuksela</p>
-    <p class="venue">arXiv:2604.13580, 2026</p>
+    <p class="venue">Physical Review D、2026年12月 · <a href="https://researchmap.jp/alvinli/published_papers/53389551">論文情報</a></p>
   </article>
 
   <article class="publication">

@@ -10,21 +10,25 @@ description: "Alvin Ka Yue Li のプロフィール。"
 
 # プロフィール
 
-<p class="lead">現在の役職、研究分野、経歴を簡潔にまとめたページです。</p>
+<p class="lead">東京大学大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU）の特任助教です。重力波レンズ効果、低レイテンシ検出、天空位置推定を中心に、重力波の検出と解釈のための解析手法を開発しています。</p>
+
+探索手法の開発と、実際の観測で求められる運用をつなぐ研究に取り組んでいます。既知の重力波イベントに対応する微弱なレンズ信号を探す TESLA フレームワークを提案し、TESLA-X の開発を主導しました。また、複数のイベントに共通する情報を用いた検出・天空位置推定の研究や、マルチメッセンジャー追観測を支えるリアルタイム検出・アラート基盤の調整にも携わっています。
+
+2024年6月に Caltech で博士号を取得し、同年9月から RESCEU の客員共同研究員および Croucher Postdoctoral Fellow として研究を進めました。2026年9月に現職に着任しました。研究に加え、物理学や重力波データ解析の教育・学生指導にも取り組んでいます。
 
 <div class="research-summary">
   <div>
     <span class="summary-label">現在の役割</span>
-    <strong>東京大学における重力波データ解析研究者</strong>
+    <strong>東京大学 RESCEU 特任助教</strong>
   </div>
   <div>
     <span class="summary-label">共同研究での役割</span>
-    <strong>IGWN Low-Latency Alert Working Group KAGRA 共同議長</strong><br>
-    <strong>IGWN Gravitational Lensing Working Group 共同議長</strong>
+    <strong>LVK Low-Latency Alert and Electromagnetic Follow-up Group KAGRA 共同議長</strong><br>
+    <strong>LVK Gravitational-Wave Lensing Working Group 共同議長</strong>
   </div>
   <div>
-    <span class="summary-label">支援</span>
-    <strong>Croucher Postdoctoral Fellowship, 2024 - 2026</strong>
+    <span class="summary-label">フェローシップ</span>
+    <strong>Croucher Postdoctoral Fellowship, 2024年9月 - 2026年8月</strong>
   </div>
 </div>
 
@@ -32,12 +36,12 @@ description: "Alvin Ka Yue Li のプロフィール。"
 
 <div class="timeline">
   <div class="timeline-item">
-    <strong>東京大学 宇宙線研究所附属宇宙基礎物理学研究センター プロジェクト助教</strong>
-    <span class="meta">2026年9月 - 現在。researchmap に掲載された予定任用。</span>
+    <strong>東京大学 大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU） 特任助教</strong>
+    <span class="meta">2026年9月 - 現在</span>
   </div>
   <div class="timeline-item">
-    <strong>東京大学 宇宙線研究所附属宇宙基礎物理学研究センター 客員共同研究員</strong>
-    <span class="meta">2024年9月 - 現在</span>
+    <strong>東京大学 大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU） 客員共同研究員</strong>
+    <span class="meta">2024年9月 - 2026年8月</span>
   </div>
   <div class="timeline-item">
     <strong>香港中文大学 研究員</strong>
@@ -50,7 +54,7 @@ description: "Alvin Ka Yue Li のプロフィール。"
 <div class="timeline">
   <div class="timeline-item">
     <strong>Croucher Postdoctoral Fellowship</strong>
-    <span class="meta">Croucher Foundation, 2024 - 2026</span>
+    <span class="meta">Croucher Foundation, 2024年9月 - 2026年8月</span>
     <ul class="list-clean">
       <li><strong>目的</strong><br><span class="meta">香港外で自然科学、医学、技術分野のフルタイム研究を支援するポスドク向けフルコスト助成。</span></li>
       <li><strong>年間生活手当</strong><br><span class="meta">年額 USD48,240。</span></li>

@@ -6,7 +6,7 @@ lang: en
 alternate_url: /ja/
 seo_title: "Alvin Ka Yue Li | Project Assistant Professor, University of Tokyo"
 person_schema: true
-description: "Research website for Alvin Ka Yue Li."
+description: "Alvin Ka Yue Li, Project Assistant Professor at RESCEU, University of Tokyo. Gravitational-wave lensing, low-latency alerts, and sky localization."
 ---
 
 <section class="hero">
@@ -57,11 +57,20 @@ description: "Research website for Alvin Ka Yue Li."
   </article>
 </div>
 
+## Collaboration Leadership
+
+<p>I help coordinate international research and real-time alert infrastructure within the LIGO–Virgo–KAGRA (LVK) Collaboration.</p>
+
+<ul class="list-clean">
+  <li><strong>KAGRA co-chair</strong><br><span class="meta">LVK Low-Latency Alert and Electromagnetic Follow-up Group</span></li>
+  <li><strong>Co-chair</strong><br><span class="meta">LVK Gravitational-Wave Lensing Working Group</span></li>
+</ul>
+
 ## Selected Work
 
 <ul class="list-clean">
   <li><strong>TESLA / TESLA-X</strong><br><span class="meta">Targeted searches for subthreshold lensed gravitational-wave signals.</span></li>
-  <li><strong>KAGRA low-latency operations</strong><br><span class="meta">Real-time alert coordination and follow-up support.</span></li>
+  <li><strong>KAGRA rapid-alert integration</strong><br><span class="meta">Coordinating detection pipelines, validation, and alert workflows for multi-messenger follow-up.</span></li>
   <li><strong>Sky localization studies</strong><br><span class="meta">Detector sensitivity and repeated-signal localization.</span></li>
 </ul>
 

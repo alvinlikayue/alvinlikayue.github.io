@@ -16,12 +16,12 @@ description: "Alvin Ka Yue Li の履歴書。"
 
 <div class="timeline">
   <div class="timeline-item">
-    <strong>東京大学 宇宙線研究所附属宇宙基礎物理学研究センター プロジェクト助教</strong>
-    <span class="meta">2026年9月 - 現在。researchmap に掲載された予定任用。</span>
+    <strong>東京大学 大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU） 特任助教</strong>
+    <span class="meta">2026年9月 - 現在</span>
   </div>
   <div class="timeline-item">
-    <strong>東京大学 宇宙線研究所附属宇宙基礎物理学研究センター 客員共同研究員</strong>
-    <span class="meta">2024年9月 - 現在</span>
+    <strong>東京大学 大学院理学系研究科附属ビッグバン宇宙国際研究センター（RESCEU） 客員共同研究員</strong>
+    <span class="meta">2024年9月 - 2026年8月</span>
   </div>
   <div class="timeline-item">
     <strong>香港中文大学 研究員</strong>
@@ -50,8 +50,8 @@ description: "Alvin Ka Yue Li の履歴書。"
 
 <ul class="list-clean">
   <li><strong>Gravitational Wave Open Data Workshop Tokyo 2026 共同主催・講師</strong><br><span class="meta">2026年春</span></li>
-  <li><strong>IGWN Low-Latency Alert Working Group KAGRA 共同議長</strong><br><span class="meta">現在</span></li>
-  <li><strong>IGWN Gravitational Lensing Working Group 共同議長</strong><br><span class="meta">現在</span></li>
+  <li><strong>LVK Low-Latency Alert and Electromagnetic Follow-up Group KAGRA 共同議長</strong><br><span class="meta">2025年2月 - 現在</span></li>
+  <li><strong>LVK Gravitational-Wave Lensing Working Group 共同議長</strong><br><span class="meta">2026年9月 - 現在</span></li>
   <li><strong>LVK Collaboration O4b Lensing Paper Editorial Team Chair</strong><br><span class="meta">2025年 - 2026年</span></li>
   <li><strong>CUHK-UTokyo Summer Undergraduate Research Exchange Programme 受入指導教員</strong><br><span class="meta">2025年夏</span></li>
   <li><strong>LVK Collaboration O4a・O3b Lensing Papers 解析担当・Editorial Team Member</strong><br><span class="meta">2023年 - 2025年</span></li>
@@ -63,7 +63,7 @@ description: "Alvin Ka Yue Li の履歴書。"
 <ul class="list-clean">
   <li>
     <strong>Croucher Postdoctoral Fellowship</strong><br>
-    <span class="meta">Croucher Foundation, 2024 - 2026</span>
+    <span class="meta">Croucher Foundation, 2024年9月 - 2026年8月</span>
     <ul class="list-clean">
       <li><strong>目的</strong><br><span class="meta">香港外で自然科学、医学、技術分野のフルタイム研究を支援するポスドク向けフルコスト助成。</span></li>
       <li><strong>年間生活手当</strong><br><span class="meta">年額 USD48,240。</span></li>

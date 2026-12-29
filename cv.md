@@ -17,11 +17,11 @@ description: "Curriculum vitae for Alvin Ka Yue Li."
 <div class="timeline">
   <div class="timeline-item">
     <strong>Project Assistant Professor, Research Center for the Early Universe, University of Tokyo</strong>
-    <span class="meta">September 2026 - present. Future-dated appointment listed on researchmap.</span>
+    <span class="meta">September 2026 - present</span>
   </div>
   <div class="timeline-item">
     <strong>Visiting Collaborative Researcher, Research Center for the Early Universe, University of Tokyo</strong>
-    <span class="meta">September 2024 - present</span>
+    <span class="meta">September 2024 - August 2026</span>
   </div>
   <div class="timeline-item">
     <strong>Researcher, The Chinese University of Hong Kong</strong>
@@ -50,8 +50,8 @@ description: "Curriculum vitae for Alvin Ka Yue Li."
 
 <ul class="list-clean">
   <li><strong>Co-organizer and Lecturer, Gravitational Wave Open Data Workshop Tokyo 2026</strong><br><span class="meta">Spring 2026</span></li>
-  <li><strong>KAGRA co-chair, IGWN Low-Latency Alert Working Group</strong><br><span class="meta">Current</span></li>
-  <li><strong>Co-chair, IGWN Gravitational Lensing Working Group</strong><br><span class="meta">Current</span></li>
+  <li><strong>KAGRA co-chair, LVK Low-Latency Alert and Electromagnetic Follow-up Group</strong><br><span class="meta">February 2025 - present</span></li>
+  <li><strong>Co-chair, LVK Gravitational-Wave Lensing Working Group</strong><br><span class="meta">September 2026 - present</span></li>
   <li><strong>Editorial Team Chair, O4b Lensing Paper, LVK Collaboration</strong><br><span class="meta">2025 - 2026</span></li>
   <li><strong>Host Supervisor, Summer Undergraduate Research Exchange Programme, CUHK-UTokyo</strong><br><span class="meta">Summer 2025</span></li>
   <li><strong>Analyst and Editorial Team Member, O4a and O3b Lensing Papers, LVK Collaboration</strong><br><span class="meta">2023 - 2025</span></li>
@@ -63,7 +63,7 @@ description: "Curriculum vitae for Alvin Ka Yue Li."
 <ul class="list-clean">
   <li>
     <strong>Croucher Postdoctoral Fellowship</strong><br>
-    <span class="meta">Croucher Foundation, 2024 - 2026</span>
+    <span class="meta">Croucher Foundation, September 2024 - August 2026</span>
     <ul class="list-clean">
       <li><strong>Purpose</strong><br><span class="meta">Full-cost postdoctoral award supporting full-time research in natural sciences, medicine, or technology outside Hong Kong.</span></li>
       <li><strong>Annual maintenance allowance</strong><br><span class="meta">USD48,240 per annum.</span></li>

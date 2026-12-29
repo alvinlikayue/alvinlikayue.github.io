@@ -1244,6 +1244,10 @@ caption {
 }
 
 @media (max-width: 560px) {
+    .page-shell {
+        padding-top: 84px;
+    }
+
     .menu-toggle {
         right: -44px;
         width: 44px;

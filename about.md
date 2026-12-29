@@ -10,21 +10,25 @@ description: "About Alvin Ka Yue Li."
 
 # About
 
-<p class="lead">A compact overview of my current roles, research areas, and background.</p>
+<p class="lead">I am a Project Assistant Professor at the Research Center for the Early Universe (RESCEU), Graduate School of Science, University of Tokyo. I develop methods for finding and interpreting gravitational waves, with a focus on gravitational-wave lensing, low-latency detection, and sky localization.</p>
+
+My work connects search-method development with the practical demands of observing. I pioneered the TESLA framework and led the development of TESLA-X to search for faint, lensed counterparts of known gravitational-wave events. I also study how information shared between events can improve detection and localization, and help coordinate the real-time detection and alert infrastructure used for multi-messenger follow-up.
+
+I completed my PhD at Caltech in June 2024 and joined RESCEU as a visiting collaborative researcher and Croucher Postdoctoral Fellow in September 2024. I began my current appointment in September 2026. Alongside research, I teach and mentor students in physics and gravitational-wave data analysis.
 
 <div class="research-summary">
   <div>
     <span class="summary-label">Current role</span>
-    <strong>Researcher in gravitational-wave data analysis at the University of Tokyo</strong>
+    <strong>Project Assistant Professor, RESCEU, University of Tokyo</strong>
   </div>
   <div>
     <span class="summary-label">Collaboration role</span>
-    <strong>KAGRA co-chair, IGWN Low-Latency Alert Working Group</strong><br>
-    <strong>Co-chair, IGWN Gravitational Lensing Working Group</strong>
+    <strong>KAGRA co-chair, LVK Low-Latency Alert and Electromagnetic Follow-up Group</strong><br>
+    <strong>Co-chair, LVK Gravitational-Wave Lensing Working Group</strong>
   </div>
   <div>
-    <span class="summary-label">Support</span>
-    <strong>Croucher Postdoctoral Fellowship, 2024 - 2026</strong>
+    <span class="summary-label">Fellowship</span>
+    <strong>Croucher Postdoctoral Fellowship, September 2024 - August 2026</strong>
   </div>
 </div>
 
@@ -33,11 +37,11 @@ description: "About Alvin Ka Yue Li."
 <div class="timeline">
   <div class="timeline-item">
     <strong>Project Assistant Professor, Research Center for the Early Universe, University of Tokyo</strong>
-    <span class="meta">September 2026 - present. Future-dated appointment listed on researchmap.</span>
+    <span class="meta">September 2026 - present</span>
   </div>
   <div class="timeline-item">
     <strong>Visiting Collaborative Researcher, Research Center for the Early Universe, University of Tokyo</strong>
-    <span class="meta">September 2024 - present</span>
+    <span class="meta">September 2024 - August 2026</span>
   </div>
   <div class="timeline-item">
     <strong>Researcher, The Chinese University of Hong Kong</strong>
@@ -50,7 +54,7 @@ description: "About Alvin Ka Yue Li."
 <div class="timeline">
   <div class="timeline-item">
     <strong>Croucher Postdoctoral Fellowship</strong>
-    <span class="meta">Croucher Foundation, 2024 - 2026</span>
+    <span class="meta">Croucher Foundation, September 2024 - August 2026</span>
     <ul class="list-clean">
       <li><strong>Purpose</strong><br><span class="meta">Full-cost postdoctoral award supporting full-time research in natural sciences, medicine, or technology outside Hong Kong.</span></li>
       <li><strong>Annual maintenance allowance</strong><br><span class="meta">USD48,240 per annum.</span></li>

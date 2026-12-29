@@ -21,8 +21,8 @@ My work is motivated by a central problem in gravitational-wave astronomy: many 
   </div>
   <div>
     <span class="summary-label">Collaboration role</span>
-    <strong>KAGRA co-chair, IGWN Low-Latency Alert Working Group</strong><br>
-    <strong>Co-chair, IGWN Gravitational Lensing Working Group</strong>
+    <strong>KAGRA co-chair, LVK Low-Latency Alert and Electromagnetic Follow-up Group</strong><br>
+    <strong>Co-chair, LVK Gravitational-Wave Lensing Working Group</strong>
   </div>
   <div>
     <span class="summary-label">Methods</span>
@@ -45,7 +45,7 @@ My work is motivated by a central problem in gravitational-wave astronomy: many 
     <span class="research-number">02</span>
     <div>
       <h3>Low-latency detection and alert infrastructure</h3>
-      <p>As KAGRA co-chair of the IGWN Low-Latency Alert Working Group, I coordinate real-time gravitational-wave detection and alert workflows for multi-messenger follow-up. This includes pipeline integration, validation, and readiness work for LVK observing runs.</p>
+      <p>As KAGRA co-chair of the LVK Low-Latency Alert and Electromagnetic Follow-up Group, I coordinate real-time gravitational-wave detection and alert workflows for multi-messenger follow-up. My work connects KAGRA's integration into the alert system with pipeline validation, operational readiness, and rapid localization products that observers can use.</p>
     </div>
   </section>
 
@@ -61,7 +61,7 @@ My work is motivated by a central problem in gravitational-wave astronomy: many 
     <span class="research-number">04</span>
     <div>
       <h3>Statistically robust lensing analyses</h3>
-      <p>I work on validation, background estimation, and significance evaluation for gravitational-wave lensing candidates, including mock-data challenges and collaboration-wide analyses for LVK observing runs.</p>
+      <p>As co-chair of the LVK Gravitational-Wave Lensing Working Group, I help coordinate international searches for lensing signatures. My research includes validation, background estimation, and significance evaluation: testing whether similarities between events indicate a common lensed source or can arise by chance.</p>
     </div>
   </section>
 </div>
@@ -72,7 +72,7 @@ My work is motivated by a central problem in gravitational-wave astronomy: many 
   <article class="publication">
     <h3>Investigating the effect of sensitivity of KAGRA on sky localization of gravitational-wave sources from compact binary coalescences</h3>
     <p class="authors">Alvin K. Y. Li, Peony K. K. Lai, Elwin K. Y. Li, Otto A. Hannuksela</p>
-    <p class="venue">arXiv:2604.13580, 2026</p>
+    <p class="venue">Physical Review D, December 2026 · <a href="https://researchmap.jp/alvinli/published_papers/53389551">Publication record</a></p>
   </article>
 
   <article class="publication">

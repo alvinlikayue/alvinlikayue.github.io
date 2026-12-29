@@ -5,16 +5,16 @@ nav_key: home
 permalink: /ja/
 lang: ja
 alternate_url: /
-seo_title: "Alvin Ka Yue Li | プロジェクト助教・東京大学"
+seo_title: "Alvin Ka Yue Li | 特任助教・東京大学"
 person_schema: true
-description: "Alvin Ka Yue Li の研究ウェブサイト。"
+description: "東京大学 RESCEU 特任助教 Alvin Ka Yue Li。重力波レンズ効果、低レイテンシアラート、天空位置推定の研究。"
 ---
 
 <section class="hero">
   <div>
     <p class="eyebrow">重力波データ解析</p>
     <h1>Alvin Ka Yue Li</h1>
-    <p class="lead">東京大学のプロジェクト助教として、重力波データ解析、低レイテンシ検出、天空位置推定、重力波レンズ効果の研究に取り組んでいます。</p>
+    <p class="lead">東京大学の特任助教として、重力波データ解析、低レイテンシ検出、天空位置推定、重力波レンズ効果の研究に取り組んでいます。</p>
     <div class="hero-actions">
       <a class="button" href="{{ '/ja/about/' | relative_url }}">プロフィール</a>
       <a class="button" href="{{ '/ja/research/' | relative_url }}">研究</a>
@@ -33,7 +33,7 @@ description: "Alvin Ka Yue Li の研究ウェブサイト。"
 <div class="section-grid">
   <article class="card">
     <h3>所属</h3>
-    <p>2026年9月から東京大学のプロジェクト助教。元 CUHK 研究員。</p>
+    <p>2026年9月から東京大学の特任助教。元 CUHK 研究員。</p>
     <a href="{{ '/ja/about/' | relative_url }}">詳しく見る</a>
   </article>
   <article class="card">
@@ -58,11 +58,20 @@ description: "Alvin Ka Yue Li の研究ウェブサイト。"
   </article>
 </div>
 
+## 国際共同研究での役割
+
+<p>LIGO–Virgo–KAGRA（LVK）コラボレーションにおいて、国際共同研究とリアルタイムアラート基盤の調整に携わっています。</p>
+
+<ul class="list-clean">
+  <li><strong>KAGRA 共同議長</strong><br><span class="meta">LVK Low-Latency Alert and Electromagnetic Follow-up Group</span></li>
+  <li><strong>共同議長</strong><br><span class="meta">LVK Gravitational-Wave Lensing Working Group</span></li>
+</ul>
+
 ## 代表的な取り組み
 
 <ul class="list-clean">
   <li><strong>TESLA / TESLA-X</strong><br><span class="meta">しきい値下のレンズ重力波信号を探すターゲット探索。</span></li>
-  <li><strong>KAGRA 低レイテンシ運用</strong><br><span class="meta">リアルタイムアラートの調整と追観測支援。</span></li>
+  <li><strong>KAGRA の迅速アラートへの統合</strong><br><span class="meta">マルチメッセンジャー追観測に向けた検出パイプライン、検証、アラートワークフローの調整。</span></li>
   <li><strong>天空位置推定研究</strong><br><span class="meta">検出器感度と反復信号による位置推定。</span></li>
 </ul>
 
